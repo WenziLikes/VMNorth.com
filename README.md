@@ -125,7 +125,7 @@ flowchart LR
     Server --> Email["Resend / SMTP email"]
 ```
 
-Detailed technical context is available in [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md). A short interview walkthrough is available in [Demo Script](./docs/DEMO_SCRIPT.md).
+Detailed technical context is available in [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md). A short interview walkthrough is available in [Demo Script](./docs/DEMO_SCRIPT.md). Canadian recruiters can use the [Canadian HR Summary](./docs/HR_SUMMARY_CA.md); Russian-speaking reviewers can use the [Russian HR Summary](./docs/HR_SUMMARY_RU.md).
 
 ## Full-Stack Delivery
 
