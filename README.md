@@ -22,7 +22,7 @@ The public experience supports English, French, Spanish, and Russian routes. The
 | --- | --- | --- | --- |
 | React, TypeScript, React Router, Vite | Node.js HTTP server | PostgreSQL, JSON content stores, Server-Sent Events | Docker, Docker Compose, GitHub Actions, smoke checks |
 
-Additional implementation areas include CSS Modules, Three.js, SMTP notifications, WebAuthn passkeys, TOTP, recovery codes, secure cookies, and audit logging.
+Additional implementation areas include CSS Modules, Three.js, Resend/SMTP notifications, S3/R2 attachment storage, WebAuthn passkeys, TOTP, recovery codes, secure cookies, and audit logging.
 
 ## Selected Screens
 
@@ -121,10 +121,34 @@ flowchart LR
     Web --> Server["Node.js server"]
     Server --> Database[("PostgreSQL")]
     Server --> Content["Editable content stores"]
-    Server --> Email["Email notifications"]
+    Server --> Objects["S3/R2 attachments"]
+    Server --> Email["Resend / SMTP email"]
 ```
 
 Detailed technical context is available in [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md). A short interview walkthrough is available in [Demo Script](./docs/DEMO_SCRIPT.md).
+
+## Full-Stack Delivery
+
+The project is built as a real full-stack system, not a static-only portfolio.
+
+- Frontend: React, TypeScript, React Router, Vite, CSS Modules, shared route shells, localized copy modules, responsive public and admin UI.
+- Backend: custom Node.js HTTP server that serves the compiled frontend, owns `/api/chat/*`, runs admin auth, manages SSE streams, validates data, sends email, and exposes health/readiness/metrics.
+- Data: PostgreSQL stores chat sessions, messages, admin tokens, and presence; JSON runtime stores keep portfolio, briefs, analytics, CMS overrides, admin profile, auth metadata, and audit history.
+- Files: production chat attachments are designed for Cloudflare R2 or another S3-compatible bucket; local storage remains available for development or fallback deployments.
+- Email: Resend is the production provider with signed delivery/bounce webhooks; SMTP is available as a fallback.
+
+Deployment shape:
+
+```text
+vmnorth.com
+  -> Cloudflare DNS/proxy/WAF
+  -> Caddy HTTPS reverse proxy on VPS
+  -> Node.js application container
+  -> PostgreSQL container + persistent runtime storage
+  -> R2/S3 attachments + Resend email delivery
+```
+
+Docker Compose runs Caddy, Node.js, and PostgreSQL while keeping the app and database private on the Docker network. GitHub Actions runs security audit, environment validation, linting, tests, TypeScript checks, production build, performance budgets, layout/locale checks, built-server smoke checks, and scheduled production smoke monitoring.
 
 ## Source Code
 

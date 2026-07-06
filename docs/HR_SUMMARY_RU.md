@@ -20,8 +20,8 @@ VMNorth.com — это не просто лендинг и не только в�
 - Realtime: Server-Sent Events для visitor/admin обновлений
 - Database: PostgreSQL для чатов, сообщений, сессий и presence
 - Runtime storage: защищённые JSON-файлы для briefs, portfolio, analytics, CMS, auth и audit log
-- Files: persistent local storage или S3-compatible storage
-- Email: Nodemailer и SMTP
+- Files: Cloudflare R2/S3-compatible storage для production attachments, local storage как fallback
+- Email: Resend API с signed webhooks, SMTP как fallback
 - Security: passkey/WebAuthn, TOTP, recovery codes, secure cookies, rate limits и IP allowlist
 
 ## Как проект выложен
@@ -34,9 +34,10 @@ vmnorth.com
   -> Caddy HTTPS reverse proxy
   -> Node.js container
   -> PostgreSQL + persistent runtime storage
+  -> R2/S3 attachments + Resend email delivery
 ```
 
-Docker Compose запускает Caddy, Node.js и PostgreSQL. Node.js и база данных не публикуются напрямую в интернет. GitHub Actions проверяет security audit, lint, tests, TypeScript, production build, performance budgets и smoke tests. Отдельный workflow проверяет production URL каждые 30 минут.
+Docker Compose запускает Caddy, Node.js и PostgreSQL. Node.js и база данных не публикуются напрямую в интернет. Attachments рассчитаны на Cloudflare R2/S3-compatible bucket, email — на Resend с webhook-статусами доставки и SMTP fallback. GitHub Actions проверяет security audit, lint, tests, TypeScript, production build, performance budgets и smoke tests. Отдельный workflow проверяет production URL каждые 30 минут.
 
 ## Как объяснять на интервью
 
