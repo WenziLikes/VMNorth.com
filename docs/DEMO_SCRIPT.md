@@ -1,39 +1,32 @@
 # Demo Script
 
-Use this as a short walkthrough for recruiters, hiring managers, or interviewers.
+Use this as a short walkthrough for recruiters, hiring managers, or technical interviewers. The goal is to show product judgment and engineering boundaries, not to enumerate every feature.
 
-## 2-Minute Version
+## Two-Minute Version
 
-VMNorth.com is a production-oriented digital studio platform. It includes a multilingual public website, portfolio project pages, pricing and service pages, client brief intake, visitor chat, and a secure admin workspace with operations views.
+VMNorth.com turns a multilingual studio website into an operating product: visitors can evaluate services, submit a structured brief, browse work, or start a conversation; the operator can manage leads, connected websites, content, health, and releases from an installable passkey-first Admin PWA.
 
-The strongest engineering signals are:
-
-- Full-stack ownership across frontend, backend, auth, realtime behavior, and deployment
-- Product thinking beyond a landing page
-- Secure admin design with passkeys, TOTP, recovery codes, and audit logging
-- Admin operations for saved briefs, local analytics, content copy, release CI, health, and retention
-- Production readiness through Docker, environment checks, release checks, and smoke validation
-- Documentation written for both engineering handoff and non-technical review
+The public package includes measured verification results, real product screens, an architecture explanation, and a sanitized deployment model. Private source and production configuration remain separate.
 
 ## Suggested Walkthrough
 
-1. Open `https://vmnorth.com/` and show the brand, navigation, localization, and responsive UI.
-2. Open `https://vmnorth.com/services/overview` and `https://vmnorth.com/pricing` to show structured marketing and commercial routes.
-3. Open `https://vmnorth.com/work/brand-websites` to show a dynamic portfolio project route backed by editable project content.
-4. Open `https://vmnorth.com/brief` and explain how it turns a lead into a structured project intake.
-5. Open `https://vmnorth.com/apps/flipclock-display` and mention the app-specific support/privacy release pages.
-6. Show the admin sign-in screenshot and explain the passkey-first auth model with TOTP and recovery-code fallback.
-7. Finish with the architecture overview and release process documentation.
+1. Start with the [README overview](../README.md) and explain the problem, constraints, and key decisions.
+2. Point to [Verified Results](../README.md#verified-results): 162 passing tests, production builds and budgets, responsive smoke coverage, and Lighthouse lab results.
+3. Open [vmnorth.com](https://vmnorth.com), [pricing](https://vmnorth.com/pricing), and the [project brief](https://vmnorth.com/brief) to show the public conversion flow and multilingual route system.
+4. Show the [Admin Operations](../README.md#admin-operations) screenshots: overview, multi-site inbox, connected-site controls, and system health. The screenshots use synthetic data.
+5. Explain that `admin.vmnorth.com` is an installable PWA sharing the protected backend, database, and authentication boundary with the public product.
+6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL plus JSON storage, same-origin delivery, and security boundaries.
+7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
 
-## Interview Framing
+## Strong Interview Framing
 
-Strong short summary:
+> Built a multilingual full-stack product platform with structured lead intake, real-time visitor chat, an installable passkey-first Admin PWA, connected-site controls, persistent backend data, consent-gated analytics, and CI-backed production verification.
 
-Built a multilingual React and Node.js product platform with visitor chat, lead intake, secure admin operations, local analytics, content copy management, portfolio publishing, Dockerized deployment, CI checks, and production runbooks.
+Useful follow-up points:
 
-Good follow-up points:
+- I treated the system as an operated product, not a static portfolio.
+- I used SSE because updates are primarily server-to-client while writes remain explicit HTTP requests.
+- I separated transactional data from bounded editable documents instead of forcing every workload into one store.
+- I kept public evidence useful without exposing private source, production credentials, or customer data.
 
-- I treated the project as an operational product, not just a static website.
-- I implemented custom chat and admin flows to show backend ownership.
-- I documented the system so another engineer or reviewer could understand the product quickly.
-- I designed the release process around repeatable verification rather than manual confidence.
+For a private technical walkthrough: [LinkedIn](https://www.linkedin.com/in/viacheslav-murakhin) · [hello@vmnorth.com](mailto:hello@vmnorth.com)

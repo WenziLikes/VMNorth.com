@@ -1,30 +1,108 @@
 # VMNorth.com
 
-**Multilingual digital product studio platform with public sales flows, real-time visitor communication, and a secure operating workspace.**
+**A multilingual full-stack product platform for sales, lead intake, real-time visitor communication, app releases, and secure business operations.**
 
-[Live website](https://vmnorth.com) · [Pricing](https://vmnorth.com/pricing) · [Project brief](https://vmnorth.com/brief) · [Selected work](https://vmnorth.com/work/brand-websites)
+[Live website](https://vmnorth.com) · [Pricing](https://vmnorth.com/pricing) · [Project brief](https://vmnorth.com/brief) · [Selected work](https://vmnorth.com/work/brand-websites) · [Portfolio](https://viacheslavmurakhin.com/projects) · [LinkedIn](https://www.linkedin.com/in/viacheslav-murakhin) · [Email](mailto:hello@vmnorth.com)
+
+> This is a presentation-only portfolio repository. It documents the product and engineering decisions without publishing private source code, credentials, databases, logs, or production configuration.
 
 ![VMNorth.com product overview](./screenshots/overview.png)
 
-## Product
+## Case Study
 
-VMNorth.com is a production-oriented platform for presenting services, converting visitors into qualified leads, publishing project work, supporting app releases, and operating the business from an internal admin workspace.
+### Problem
 
-The public experience supports English, French, Spanish, and Russian routes. The operational side includes visitor chat, saved project briefs, portfolio publishing, analytics summaries, content controls, release status, health monitoring, and account security.
+A digital studio website needed to do more than present services. It had to convert interest into structured leads, support multilingual client journeys, publish product work, provide real-time communication, and give the operator one secure place to manage the business.
 
-## My Role
+### Constraints
 
-**End-to-end product ownership:** product structure, UX, visual system, frontend, backend APIs, persistence, authentication, localization, deployment, release verification, and engineering documentation.
+- Keep public routes fast, responsive, localized, and indexable.
+- Keep chat, cookies, passkeys, APIs, and live updates on predictable trust boundaries.
+- Support operational data without exposing the database or admin runtime publicly.
+- Allow the admin experience to work as an installable application on desktop and mobile.
+- Keep the public portfolio useful to reviewers without exposing private implementation or production secrets.
 
-## Core Stack
+### Key Decisions
 
-| Frontend | Backend | Data and realtime | Delivery |
-| --- | --- | --- | --- |
-| React, TypeScript, React Router, Vite | Node.js HTTP server | PostgreSQL, JSON content stores, Server-Sent Events | Docker, Docker Compose, GitHub Actions, smoke checks |
+- A React and TypeScript frontend is served by the same Node.js origin that owns APIs, authentication, email, and Server-Sent Events.
+- PostgreSQL stores concurrent chat and session data; small, inspectable JSON stores hold editable content and selected operational metadata.
+- The admin workspace is delivered as a separate installable PWA at `admin.vmnorth.com` while sharing the same protected backend.
+- Connected sites use a lightweight embed with a stable `siteId`, allowing one admin panel to control chat across up to 32 websites.
+- Project brief answers are validated and persisted server-side, then compiled into a PDF-ready document and email workflow.
+- GA4 lead events are consent-gated, while selected first-party operational analytics remain available to the admin workspace.
 
-Additional implementation areas include CSS Modules, Three.js, Resend/SMTP notifications, S3/R2 attachment storage, WebAuthn passkeys, TOTP, recovery codes, secure cookies, and audit logging.
+### Outcome
 
-## Selected Screens
+The result is an operable product platform rather than a static portfolio: multilingual acquisition routes, structured project briefs, portfolio publishing, visitor chat, connected-site controls, analytics, health and release views, and passkey-first administration all work as one system.
+
+### What I Learned
+
+The most valuable architectural work was not adding isolated features; it was defining clear boundaries between public and admin surfaces, transactional and editable data, live and asynchronous communication, and public evidence versus private operational detail.
+
+## Verified Results
+
+Verification snapshot: **August 30, 2026 (America/Toronto)**.
+
+| Check | Verified result |
+| --- | --- |
+| Release pipeline | ESLint, frontend/server TypeScript checks, production environment validation, production builds, and performance budgets passed |
+| Automated tests | **162/162 tests passed across 27 test files** |
+| Lighthouse 13.4.1 — mobile | Performance **77**, Accessibility **96**, Best Practices **100**, SEO **100** |
+| Lighthouse 13.4.1 — desktop | Performance **97**, Accessibility **93**, Best Practices **96**, SEO **100** |
+| Mobile lab signals | FCP **3.2 s**, LCP **4.7 s**, TBT **20 ms**, CLS **0** |
+| Desktop lab signals | FCP **0.7 s**, LCP **1.1 s**, TBT **0 ms**, CLS **0** |
+| Responsive smoke matrix | Seven public/admin entry routes passed at **390×1100**, **768×1100**, and **1280×900**; the homepage also had **0 px horizontal overflow at 390×844** |
+| Public bundle budgets | App JS **68.3/150 KiB gzip**, app CSS **5.4/24 KiB gzip**, Three.js **112.7/125 KiB gzip**, public images **11.8/15 MiB** |
+| Live links | Homepage, pricing, brief, services, selected work, and app-release routes returned HTTP `200` |
+
+Lighthouse values are reproducible lab results from the local production build, not field Web Vitals or an uptime SLA. Results can vary with hardware and Lighthouse versions.
+
+## Product Surfaces
+
+- Public marketing routes for services, process, pricing, regional markets, contact, and small-business offers
+- English, French, Spanish, and Russian route experiences
+- Dynamic portfolio pages backed by editable project content
+- Guided brief intake with server persistence, email delivery state, and PDF-ready output
+- Visitor chat with restore, attachments, typing state, presence, SSE updates, and email follow-up
+- Installable Admin PWA at `admin.vmnorth.com`
+- Connected-sites registry with a per-site chat switch and source attribution
+- Admin workspaces for inbox, briefs, local analytics, GA4 lead signals, observability, content, portfolio, health, release status, backups, audit history, and settings
+- App catalog with product, support, privacy, and privacy-choice routes
+
+## Admin Operations
+
+The screenshots below use an isolated local runtime and synthetic `.test` contacts. They contain no production conversations, credentials, or customer data.
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Operational overview</strong><br><br>
+      <img src="./screenshots/admin-overview.png" alt="VMNorth admin operational overview with synthetic data">
+    </td>
+    <td width="50%">
+      <strong>Connected-sites control</strong><br><br>
+      <img src="./screenshots/admin-connected-sites.png" alt="VMNorth connected-sites admin workspace">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Multi-site inbox</strong><br><br>
+      <img src="./screenshots/admin-inbox.png" alt="VMNorth admin inbox with synthetic conversations">
+    </td>
+    <td width="50%">
+      <strong>System health</strong><br><br>
+      <img src="./screenshots/admin-system-health.png" alt="VMNorth system health workspace in an isolated runtime">
+    </td>
+  </tr>
+</table>
+
+The workspace is entered through passkey-first authentication, with TOTP and one-time recovery codes available as controlled fallback methods.
+
+<p align="center">
+  <img src="./screenshots/admin-login.png" alt="VMNorth passkey-first admin sign-in" width="720">
+</p>
+
+## Selected Public Screens
 
 <table>
   <tr>
@@ -43,25 +121,15 @@ Additional implementation areas include CSS Modules, Three.js, Resend/SMTP notif
       <img src="./screenshots/brand-websites.png" alt="VMNorth project case page">
     </td>
     <td width="50%">
-      <strong>App release destination</strong><br><br>
-      <img src="./screenshots/flipclock-display-product.png" alt="FlipClock Display release page">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
       <strong>Public product experience</strong><br><br>
       <img src="./screenshots/homepage.png" alt="VMNorth homepage">
-    </td>
-    <td width="50%">
-      <strong>Passkey-first admin access</strong><br><br>
-      <img src="./screenshots/admin-login.png" alt="VMNorth admin sign-in">
     </td>
   </tr>
 </table>
 
 ## Mobile Experience
 
-Captured with a real mobile browser context at a `390 × 844` CSS viewport. Each page was verified with no horizontal document overflow.
+These screens were captured with a real mobile browser context at a `390 × 844` CSS viewport.
 
 <table>
   <tr>
@@ -94,62 +162,69 @@ Captured with a real mobile browser context at a `390 × 844` CSS viewport. Each
   </tr>
 </table>
 
-## Product Surfaces
+## App and Trust Surfaces
 
-- Public marketing routes for services, process, pricing, regions, and contact
-- Dynamic portfolio pages backed by editable project content
-- Guided brief intake for structured project discovery
-- Visitor chat with session restore, attachments, typing state, presence, and follow-up
-- App catalog with product, support, privacy, and privacy-choice routes
-- Admin workspace for inbox, briefs, analytics, content, portfolio, releases, and system health
+<table>
+  <tr>
+    <td width="50%">
+      <strong>App catalog</strong><br><br>
+      <img src="./screenshots/apps-catalog.png" alt="VMNorth app catalog">
+    </td>
+    <td width="50%">
+      <strong>Product release page</strong><br><br>
+      <img src="./screenshots/flipclock-display-product.png" alt="FlipClock Display product page">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Support documentation</strong><br><br>
+      <img src="./screenshots/flipclock-display-support.png" alt="FlipClock Display support page">
+    </td>
+    <td width="50%">
+      <strong>Privacy documentation</strong><br><br>
+      <img src="./screenshots/flipclock-display-privacy.png" alt="FlipClock Display privacy page">
+    </td>
+  </tr>
+</table>
 
-## Engineering Highlights
+## Core Stack
 
-- Shared route shells keep navigation, localization, theme, support chat, and metadata consistent.
-- The Node.js runtime serves the frontend and APIs from one origin.
-- Server-Sent Events provide live visitor and admin updates without a third-party chat service.
-- PostgreSQL stores operational data; inspected JSON stores support editable content and selected admin state.
-- Admin authentication is passkey-first with TOTP and one-time recovery-code fallback.
-- Release verification covers linting, tests, type checks, environment validation, production build, performance budgets, and smoke checks.
+| Frontend | Backend | Data and realtime | Delivery |
+| --- | --- | --- | --- |
+| React 19, TypeScript, React Router, Vite | Custom Node.js HTTP server | PostgreSQL, inspected JSON stores, Server-Sent Events | Docker Compose, Caddy, Cloudflare, private GitHub Actions CI |
+
+Additional implementation areas include CSS Modules, Three.js, WebAuthn passkeys, TOTP, recovery codes, secure cookies, audit logging, S3/R2-compatible attachment storage, Resend/SMTP delivery, GA4 consent handling, and PDF brief generation.
 
 ## System Shape
 
 ```mermaid
 flowchart LR
-    Visitor["Visitors"] --> Web["React + TypeScript"]
-    Admin["Admin workspace"] --> Web
-    Web --> Server["Node.js server"]
+    Visitor["Public visitors"] --> Web["React public app"]
+    External["Connected websites"] --> Embed["Site-aware chat embed"]
+    Embed --> Server
+    Admin["Admin PWA"] --> Server["Node.js same-origin server"]
+    Web --> Server
     Server --> Database[("PostgreSQL")]
-    Server --> Content["Editable content stores"]
+    Server --> Content["Editable JSON stores"]
     Server --> Objects["S3/R2 attachments"]
-    Server --> Email["Resend / SMTP email"]
+    Server --> Email["Resend / SMTP"]
+    Web --> GA4["Consent-gated GA4"]
 ```
 
-Detailed technical context is available in [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md). A short interview walkthrough is available in [Demo Script](./docs/DEMO_SCRIPT.md). Canadian recruiters can use the [Canadian HR Summary](./docs/HR_SUMMARY_CA.md); Russian-speaking reviewers can use the [Russian HR Summary](./docs/HR_SUMMARY_RU.md).
+Read [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md) for data flows, security boundaries, and trade-offs. Read [Deployment Overview](./docs/DEPLOYMENT_OVERVIEW.md) for the sanitized production topology. Use [Demo Script](./docs/DEMO_SCRIPT.md) for a short interview walkthrough. Reviewer briefs are available for [Canadian hiring teams](./docs/HR_SUMMARY_CA.md) and [Russian-speaking reviewers](./docs/HR_SUMMARY_RU.md).
 
-## Full-Stack Delivery
+## CI and Source Access
 
-The project is built as a real full-stack system, not a static-only portfolio.
+**CI and production monitoring run in the private source repository.** The private pipeline covers security audit, environment validation, linting, tests, frontend and server type checks, production builds, performance budgets, layout/locale checks, built-server smoke checks, and scheduled production monitoring.
 
-- Frontend: React, TypeScript, React Router, Vite, CSS Modules, shared route shells, localized copy modules, responsive public and admin UI.
-- Backend: custom Node.js HTTP server that serves the compiled frontend, owns `/api/chat/*`, runs admin auth, manages SSE streams, validates data, sends email, and exposes health/readiness/metrics.
-- Data: PostgreSQL stores chat sessions, messages, admin tokens, and presence; JSON runtime stores keep portfolio, briefs, analytics, CMS overrides, admin profile, auth metadata, and audit history.
-- Files: production chat attachments are designed for Cloudflare R2 or another S3-compatible bucket; local storage remains available for development or fallback deployments.
-- Email: Resend is the production provider with signed delivery/bounce webhooks; SMTP is available as a fallback.
+This public repository intentionally contains no workflows or source code. A private source walkthrough can be arranged for a serious hiring or technical-review conversation without sharing production credentials, customer data, or operational secrets.
 
-Deployment shape:
+## Contact
 
-```text
-vmnorth.com
-  -> Cloudflare DNS/proxy/WAF
-  -> Caddy HTTPS reverse proxy on VPS
-  -> Node.js application container
-  -> PostgreSQL container + persistent runtime storage
-  -> R2/S3 attachments + Resend email delivery
-```
+For a technical walkthrough, private code review, or product discussion:
 
-Docker Compose runs Caddy, Node.js, and PostgreSQL while keeping the app and database private on the Docker network. GitHub Actions runs security audit, environment validation, linting, tests, TypeScript checks, production build, performance budgets, layout/locale checks, built-server smoke checks, and scheduled production smoke monitoring.
+- [LinkedIn — Viacheslav Murakhin](https://www.linkedin.com/in/viacheslav-murakhin)
+- [Email — hello@vmnorth.com](mailto:hello@vmnorth.com)
+- [Portfolio — viacheslavmurakhin.com](https://viacheslavmurakhin.com)
 
-## Source Code
-
-This repository is intentionally presentation-only. Source code, production configuration, databases, credentials, logs, and private operational materials are not public.
+Portfolio materials are provided under the repository's [custom presentation license](./LICENSE).
