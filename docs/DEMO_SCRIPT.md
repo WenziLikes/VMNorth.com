@@ -18,6 +18,8 @@ The public package includes measured verification results, real product screens,
 6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL plus JSON storage, same-origin delivery, and security boundaries.
 7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
 
+For an app release example, open [FlipClock Display](https://vmnorth.com/flipclock). Show the Mac App Store download and clock demos, then point to Support, Privacy, and Terms.
+
 ## Strong Interview Framing
 
 > Built a multilingual full-stack product platform with structured lead intake, real-time visitor chat, an installable passkey-first Admin PWA, connected-site controls, persistent backend data, consent-gated analytics, and CI-backed production verification.
