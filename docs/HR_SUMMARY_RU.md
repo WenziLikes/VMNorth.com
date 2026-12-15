@@ -27,7 +27,7 @@ VMNorth.com — production-oriented full-stack платформа, а не ма�
 
 - почему для live-обновлений выбран SSE;
 - почему PostgreSQL и JSON-хранилища отвечают за разные типы данных;
-- как single-origin упрощает cookies, WebAuthn, API и realtime-потоки;
+- как публичный сайт и Admin PWA обращаются к общему API со своих хостов;
 - как публичные материалы отделены от приватного кода и production-конфигурации.
 
 ## Доступ к исходникам

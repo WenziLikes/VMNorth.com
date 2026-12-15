@@ -1,6 +1,6 @@
 # Architecture Overview
 
-VMNorth.com is a single-origin full-stack platform with two first-party clients: the multilingual public website and an installable Admin PWA. A lightweight embed also connects external websites to the same chat and administration runtime.
+VMNorth.com serves a multilingual public website and an installable Admin PWA from a shared backend. A lightweight embed connects external websites to the same chat and administration runtime.
 
 This document intentionally describes boundaries, flows, and trade-offs without exposing private source code, credentials, host addresses, or production configuration.
 
@@ -12,7 +12,7 @@ flowchart LR
     ExternalVisitor["External-site visitor"] --> Embed["Site-aware chat embed"]
     Operator["Operator"] --> Admin["Admin PWA"]
 
-    Public --> Node["Node.js same-origin server"]
+    Public --> Node["Shared Node.js server"]
     Embed --> Node
     Admin --> Node
 
@@ -25,7 +25,7 @@ flowchart LR
     Edge["Cloudflare + Caddy"] --> Node
 ```
 
-The public website, admin routes, API, cookies, WebAuthn ceremonies, and Server-Sent Event streams stay behind the same application runtime. `admin.vmnorth.com` presents a dedicated installable frontend, but it does not introduce a second backend or database.
+The public website loads from `vmnorth.com` and the installable admin frontend loads from `admin.vmnorth.com`. Each calls the API on its own host. Both hosts route to the same application runtime and database.
 
 ## Runtime Surfaces
 

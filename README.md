@@ -24,7 +24,7 @@ A digital studio website needed to do more than present services. It had to conv
 
 ### Key Decisions
 
-- A React and TypeScript frontend is served by the same Node.js origin that owns APIs, authentication, email, and Server-Sent Events.
+- The React and TypeScript public site and Admin PWA share a Node.js server for APIs, authentication, email, and Server-Sent Events.
 - PostgreSQL stores concurrent chat and session data; small, inspectable JSON stores hold editable content and selected operational metadata.
 - The admin workspace is delivered as a separate installable PWA at `admin.vmnorth.com` while sharing the same protected backend.
 - Connected sites use a lightweight embed with a stable `siteId`, allowing one admin panel to control chat across up to 32 websites.
@@ -41,21 +41,19 @@ The most valuable architectural work was not adding isolated features; it was de
 
 ## Verified Results
 
-Verification snapshot: **August 30, 2026 (America/Toronto)**.
+On **December 15, 2026**, the local release check passed **166 tests across 27 test files**, both production builds, TypeScript checks, lint, the environment template check, and performance budgets. The built server passed public smoke checks. The Admin PWA shell, manifest, and service worker also loaded from the built server.
+
+The Lighthouse and responsive checks below ran on **August 30, 2026 (America/Toronto)**.
 
 | Check | Verified result |
 | --- | --- |
-| Release pipeline | ESLint, frontend/server TypeScript checks, production environment validation, production builds, and performance budgets passed |
-| Automated tests | **162/162 tests passed across 27 test files** |
 | Lighthouse 13.4.1 — mobile | Performance **77**, Accessibility **96**, Best Practices **100**, SEO **100** |
 | Lighthouse 13.4.1 — desktop | Performance **97**, Accessibility **93**, Best Practices **96**, SEO **100** |
 | Mobile lab signals | FCP **3.2 s**, LCP **4.7 s**, TBT **20 ms**, CLS **0** |
 | Desktop lab signals | FCP **0.7 s**, LCP **1.1 s**, TBT **0 ms**, CLS **0** |
 | Responsive smoke matrix | Seven public/admin entry routes passed at **390×1100**, **768×1100**, and **1280×900**; the homepage also had **0 px horizontal overflow at 390×844** |
-| Public bundle budgets | App JS **68.3/150 KiB gzip**, app CSS **5.4/24 KiB gzip**, Three.js **112.7/125 KiB gzip**, public images **11.8/15 MiB** |
-| Live links | Homepage, pricing, brief, services, selected work, and app-release routes returned HTTP `200` |
 
-Lighthouse values are reproducible lab results from the local production build, not field Web Vitals or an uptime SLA. Results can vary with hardware and Lighthouse versions.
+Lighthouse values come from the August local production build and can vary with hardware and Lighthouse versions.
 
 ## Product Surfaces
 
@@ -164,7 +162,7 @@ These screens were captured at a `390 × 844` CSS viewport.
 
 ## App and Trust Surfaces
 
-The FlipClock product, support, privacy, and terms captures were refreshed on November 22, 2026.
+The FlipClock product, support, privacy, and terms captures were refreshed on November 22, 2026. [App catalog](https://vmnorth.com/apps) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
 <table>
   <tr>
@@ -204,7 +202,7 @@ flowchart LR
     Visitor["Public visitors"] --> Web["React public app"]
     External["Connected websites"] --> Embed["Site-aware chat embed"]
     Embed --> Server
-    Admin["Admin PWA"] --> Server["Node.js same-origin server"]
+    Admin["Admin PWA"] --> Server["Shared Node.js server"]
     Web --> Server
     Server --> Database[("PostgreSQL")]
     Server --> Content["Editable JSON stores"]

@@ -11,11 +11,11 @@ The public package includes measured verification results, real product screens,
 ## Suggested Walkthrough
 
 1. Start with the [README overview](../README.md) and explain the problem, constraints, and key decisions.
-2. Point to [Verified Results](../README.md#verified-results): 162 passing tests, production builds and budgets, responsive smoke coverage, and Lighthouse lab results.
+2. Show the December release check with 166 passing tests and both production builds, along with the dated Lighthouse and responsive results. [Verified Results](../README.md#verified-results)
 3. Open [vmnorth.com](https://vmnorth.com), [pricing](https://vmnorth.com/pricing), and the [project brief](https://vmnorth.com/brief) to show the public conversion flow and multilingual route system.
 4. Show the [Admin Operations](../README.md#admin-operations) screenshots: overview, multi-site inbox, connected-site controls, and system health. The screenshots use synthetic data.
 5. Explain that `admin.vmnorth.com` is an installable PWA sharing the protected backend, database, and authentication boundary with the public product.
-6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL plus JSON storage, same-origin delivery, and security boundaries.
+6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL and JSON storage, and how the two frontend hosts share the API.
 7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
 
 For an app release example, open [FlipClock Display](https://vmnorth.com/flipclock). Show the Mac App Store download and clock demos, then point to Support, Privacy, and Terms.

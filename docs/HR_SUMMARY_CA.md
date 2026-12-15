@@ -34,7 +34,7 @@ Useful follow-up topics:
 
 - Why SSE was selected for live updates
 - Why transactional chat data and editable operational documents use different storage models
-- How same-origin delivery simplifies cookies, WebAuthn, APIs, and event streams
+- How the public site and Admin PWA share the API while calling it from their own hosts
 - How public portfolio evidence is separated from private source and production configuration
 
 ## Source Review
