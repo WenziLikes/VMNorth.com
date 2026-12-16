@@ -63,7 +63,7 @@ Before a release can be promoted, the private pipeline checks:
 2. Build the application container and apply the production environment at runtime.
 3. Start or update the Node.js and PostgreSQL services on the private application network.
 4. Keep persistent data stores mounted outside the replaceable application layer.
-5. Validate `/api/chat/health` and `/api/chat/ready` before considering the release healthy.
+5. Validate `/api/chat/ready` and review the database and attachment-storage checks. The standalone S3/R2 preflight verifies that the bucket supports writing, reading, and deleting a probe object.
 6. Smoke-test public routes, the admin sign-in surface, chat configuration, and required legal/support pages.
 7. Continue scheduled production checks after deployment.
 
@@ -77,7 +77,7 @@ Before a release can be promoted, the private pipeline checks:
 
 ## Failure and Recovery Model
 
-- Readiness failure keeps an unhealthy release out of normal service.
+- Both health endpoints report dependency status. `/api/chat/ready` returns HTTP `503` when a required dependency fails, which the container health check and release smoke tests can detect.
 - The previous application image remains the rollback target when a new image fails smoke checks.
 - Runtime data is not rolled back with application code unless a documented data migration requires coordinated recovery.
 - Email provider failure does not discard a saved brief or chat; delivery state remains visible for retry or fallback.
