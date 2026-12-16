@@ -40,17 +40,17 @@ The public website loads from `vmnorth.com` and the installable admin frontend l
 ### Admin PWA
 
 - Installable application at `admin.vmnorth.com`
-- Passkey-first authentication with TOTP and one-time recovery-code fallback
+- Passkey-first authentication with TOTP and one-time recovery codes for fallback
+- First-admin setup shows recovery codes and verifies TOTP before registering the passkey
 - Overview, multi-site inbox, briefs, portfolio, content, analytics, observability, health, metrics, release status, backups, audit, and settings workspaces
 - Connected-sites registry for up to 32 websites
 - Per-site chat enablement, branding, source attribution, and embed configuration
 
 ### Connected-site embed
 
-- A small asynchronous script identifies the website with a stable `siteId`
-- The server returns only safe public chat configuration for that site
-- The chat interface is isolated in a first-party frame
-- Disabling chat for a site blocks new activity without deleting existing conversations
+- An asynchronous script uses a stable `siteId` or looks up the registered website origin.
+- The chat interface runs in a first-party frame and refreshes its availability every 30 seconds.
+- The server applies the per-site chat setting to visitor sessions. Administrators can still review saved conversations for disabled sites.
 
 ## Primary Data Flows
 
@@ -121,7 +121,7 @@ JSON storage is not treated as a replacement for a relational database. It is us
 
 - Only the edge proxy is exposed publicly; the Node.js and PostgreSQL services remain private behind it.
 - Public APIs validate body size, content shape, site identity, attachment type, and authorization tokens.
-- The connected-site frame policy allows only configured HTTPS origins to embed the chat surface.
+- The chat widget has its own framing policy. The application resolves registered sites and enforces each site’s chat setting server-side.
 
 ### Admin boundary
 
@@ -143,7 +143,7 @@ JSON storage is not treated as a replacement for a relational database. It is us
 
 | Decision | Benefit | Trade-off |
 | --- | --- | --- |
-| Same-origin Node.js delivery | Simpler cookies, WebAuthn, API routing, SSE, and CORS posture | Public UI and backend releases remain coupled |
+| Same-origin API requests on each frontend host | Browser API requests and event streams stay on the site issuing them | The shared backend coordinates releases for both frontends |
 | SSE instead of WebSockets | Native browser reconnect behavior and simple proxying for primarily server-to-client updates | Client writes still require separate HTTP requests; bidirectional high-frequency traffic would need another transport |
 | PostgreSQL plus JSON stores | Transactional chat data and inspectable editable documents use storage suited to their access patterns | JSON stores need single-writer discipline, schema validation, persistent mounts, and explicit backups |
 | Separate Admin PWA, shared backend | Installable focused operator experience without duplicating business logic | Two frontend builds and hostnames must remain version-compatible |
