@@ -13,6 +13,7 @@ VMNorth.com — production-oriented full-stack платформа, а не ма�
 | Что нужно оценить | Ссылка |
 | --- | --- |
 | Возможности продукта и измеримые результаты | [README и Verified Results](../README.md#verified-results) |
+| Приложения для iPhone, iPad и Mac | [VM One и FlipClock Display](../README.md#app-and-trust-surfaces) |
 | Реальные экраны админки и connected sites | [Admin Operations](../README.md#admin-operations) |
 | Потоки данных, безопасность и архитектурные компромиссы | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Безопасная схема production deployment | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |

@@ -2,7 +2,7 @@
 
 **A multilingual full-stack product platform for sales, lead intake, real-time visitor communication, app releases, and secure business operations.**
 
-[Live website](https://vmnorth.com) · [Pricing](https://vmnorth.com/pricing) · [Project brief](https://vmnorth.com/brief) · [Selected work](https://vmnorth.com/work/brand-websites) · [FlipClock Display](https://vmnorth.com/flipclock) · [Portfolio](https://viacheslavmurakhin.com/projects) · [LinkedIn](https://www.linkedin.com/in/viacheslav-murakhin) · [Email](mailto:hello@vmnorth.com)
+[Live website](https://vmnorth.com) · [Pricing](https://vmnorth.com/pricing) · [Project brief](https://vmnorth.com/brief) · [Selected work](https://vmnorth.com/work/brand-websites) · [App catalog](https://vmnorth.com/apps) · [Portfolio](https://viacheslavmurakhin.com/projects) · [LinkedIn](https://www.linkedin.com/in/viacheslav-murakhin) · [Email](mailto:hello@vmnorth.com)
 
 > This is a presentation-only portfolio repository. It documents the product and engineering decisions without publishing private source code, credentials, databases, logs, or production configuration.
 
@@ -65,7 +65,7 @@ Lighthouse values come from the August local production build and can vary with 
 - Installable Admin PWA at `admin.vmnorth.com`
 - Connected-sites registry with a per-site chat switch and source attribution
 - Admin workspaces for inbox, briefs, local analytics, GA4 lead signals, observability, content, portfolio, health, release status, backups, audit history, and settings
-- App catalog and a FlipClock Display destination with Mac App Store download, support, privacy, and terms
+- A multilingual [app catalog](https://vmnorth.com/apps) with VM One for iPhone and iPad and FlipClock Display for Mac
 
 ## Admin Operations
 
@@ -162,26 +162,31 @@ These screens were captured at a `390 × 844` CSS viewport.
 
 ## App and Trust Surfaces
 
-The FlipClock product, support, privacy, and terms captures were refreshed on November 22, 2026. [App catalog](https://vmnorth.com/apps) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
+The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One opens the booking workspace on a separate subdomain. FlipClock Display has a dedicated product page on VMNorth.com.
+
+| App | What people can do | Download and help |
+| --- | --- | --- |
+| [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad | Clients find services and book appointments. Teams manage schedules and client records in the [studio workspace](https://booking.vmnorth.com/). | [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy) |
+| [FlipClock Display](https://vmnorth.com/flipclock) · macOS | Turn a Mac display into a fullscreen clock with scheduled launch, custom backgrounds and optional weather. | [Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms) |
 
 <table>
   <tr>
     <td width="50%">
       <strong>App catalog</strong><br><br>
-      <img src="./screenshots/apps-catalog.png" alt="VMNorth app catalog">
+      <img src="./screenshots/apps-catalog.png" alt="VMNorth app catalog with FlipClock Display and VM One">
     </td>
     <td width="50%">
-      <strong>Terms of Use</strong><br><br>
+      <strong>FlipClock Display · Terms of Use</strong><br><br>
       <img src="./screenshots/flipclock-terms.png" alt="FlipClock Display terms page">
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <strong>Support documentation</strong><br><br>
+      <strong>FlipClock Display · Support documentation</strong><br><br>
       <img src="./screenshots/flipclock-support.png" alt="FlipClock Display support page">
     </td>
     <td width="50%">
-      <strong>Privacy documentation</strong><br><br>
+      <strong>FlipClock Display · Privacy documentation</strong><br><br>
       <img src="./screenshots/flipclock-privacy.png" alt="FlipClock Display privacy page">
     </td>
   </tr>

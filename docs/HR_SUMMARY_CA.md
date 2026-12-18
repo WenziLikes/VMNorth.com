@@ -20,6 +20,7 @@ The work demonstrates end-to-end ownership across product structure, UX, fronten
 | Review goal | Start here |
 | --- | --- |
 | Product scope and measured results | [README and verification snapshot](../README.md#verified-results) |
+| Published apps for iPhone, iPad and Mac | [VM One and FlipClock Display](../README.md#app-and-trust-surfaces) |
 | Admin PWA and connected-site operations | [Admin screenshots](../README.md#admin-operations) |
 | Data flows, security, and trade-offs | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Production topology and release gates | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |
