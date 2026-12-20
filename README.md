@@ -6,7 +6,9 @@
 
 > This is a presentation-only portfolio repository. It documents the product and engineering decisions without publishing private source code, credentials, databases, logs, or production configuration.
 
-![VMNorth.com homepage](./screenshots/homepage.png)
+![VMNorth.com homepage in the Studio theme](./screenshots/homepage.png)
+
+Captured from the December 19, 2026 local production build with Studio, the default public theme.
 
 ## Case Study
 
@@ -41,7 +43,7 @@ The most valuable architectural work was not adding isolated features; it was de
 
 ## Verified Results
 
-On **December 15, 2026**, the local release check passed **166 tests across 27 test files**, both production builds, TypeScript checks, lint, the environment template check, and performance budgets. The built server passed public smoke checks. The Admin PWA shell, manifest, and service worker also loaded from the built server.
+On **December 19, 2026**, the local release check passed **166 tests across 27 test files**, both production builds, TypeScript checks, lint, environment template validation, and performance budgets. The built server passed public smoke checks. Eleven desktop and mobile public-page captures in the Studio theme showed zero page-level horizontal overflow. The Admin PWA shell, manifest, and service worker were verified on December 15.
 
 The Lighthouse and responsive checks below ran on **August 30, 2026 (America/Toronto)**.
 
@@ -59,6 +61,7 @@ Lighthouse values come from the August local production build and can vary with 
 
 - Public marketing routes for services, process, pricing, regional markets, contact, and small-business offers
 - English, French, Spanish, and Russian route experiences
+- Studio as the default visual theme, with a dedicated loading animation, responsive homepage, mobile navigation and localized page search
 - Dynamic portfolio pages backed by editable project content
 - Guided brief intake with server persistence, email delivery state, and PDF-ready output
 - Visitor chat with restore, attachments, typing state, presence, SSE updates, and email follow-up
@@ -102,6 +105,8 @@ The workspace is entered through passkey-first authentication, with TOTP and one
 
 ## Selected Public Screens
 
+Captured on December 19, 2026, from the local production build at `1280 × 900` (pricing and brief) and `1440 × 960` (selected work and FlipClock Display).
+
 <table>
   <tr>
     <td width="50%">
@@ -127,7 +132,7 @@ The workspace is entered through passkey-first authentication, with TOTP and one
 
 ## Mobile Experience
 
-These screens were captured at a `390 × 844` CSS viewport.
+The public mobile screens were captured on December 19, 2026, using a `390 × 844` CSS viewport. The Admin access screenshot is from an earlier isolated runtime.
 
 <table>
   <tr>
@@ -162,7 +167,7 @@ These screens were captured at a `390 × 844` CSS viewport.
 
 ## App and Trust Surfaces
 
-The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One opens the booking workspace on a separate subdomain. FlipClock Display has a dedicated product page on VMNorth.com.
+The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One opens the booking workspace on a separate subdomain. FlipClock Display has a dedicated product page on VMNorth.com. The catalog screenshot is from December 19, 2026. The FlipClock support, privacy and terms screenshots are from November 22.
 
 | App | What people can do | Download and help |
 | --- | --- | --- |
