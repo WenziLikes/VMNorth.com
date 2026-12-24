@@ -18,7 +18,7 @@ The public package includes measured verification results, real product screens,
 6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL and JSON storage, and how the two frontend hosts share the API.
 7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
 
-Open the [app catalog](https://vmnorth.com/apps) and compare the two product paths. Show [VM One for iPhone and iPad](https://viacheslavmurakhin.com/vm-one) and its [booking support page](https://booking.vmnorth.com/support). Then open [FlipClock Display](https://vmnorth.com/flipclock) to show the clock demos and Mac App Store link. Switch the catalog language and check that each app still leads to its own support and privacy pages.
+Open the [app catalog](https://vmnorth.com/apps) and compare the two product paths. Show [VM One for iPhone and iPad](https://viacheslavmurakhin.com/vm-one) and its [booking support page](https://booking.vmnorth.com/support). Then open [FlipClock Display](https://vmnorth.com/flipclock) to compare the clock, schedule and custom background in 1.2.0. Scroll to the separate development preview and switch between rain, sunset and snow. The Mac App Store link opens the released clock. Switch the catalog language and check that each app still leads to its own support and privacy pages.
 
 ## Strong Interview Framing
 
