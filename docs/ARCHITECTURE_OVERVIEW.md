@@ -32,6 +32,7 @@ The public website loads from `vmnorth.com` and the installable admin frontend l
 ### Public application
 
 - Multilingual marketing, pricing, regional, service, contact, and portfolio routes
+- Studio is the default public theme, with a dedicated homepage, localized navigation search, and shared mobile menu. Public routes use a coordinated loading animation with reduced-motion support.
 - Guided project brief with server persistence and PDF-ready output
 - App product, support, privacy, and privacy-choice pages
 - Visitor chat, attachments, session restore, presence, typing state, and follow-up
