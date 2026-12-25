@@ -105,7 +105,7 @@ The workspace is entered through passkey-first authentication, with TOTP and one
 
 ## Selected Public Screens
 
-Captured on December 19, 2026, from the local production build at `1280 × 900` (pricing and brief) and `1440 × 960` (selected work and FlipClock Display).
+Pricing and the brief were captured at `1280 × 900` and selected work at `1440 × 960` from the December 19, 2026 local production build. The FlipClock Display screenshot was updated on December 23 at `1440 × 960`.
 
 <table>
   <tr>
@@ -132,7 +132,7 @@ Captured on December 19, 2026, from the local production build at `1280 × 900` 
 
 ## Mobile Experience
 
-The public mobile screens were captured on December 19, 2026, using a `390 × 844` CSS viewport. The Admin access screenshot is from an earlier isolated runtime.
+The homepage, pricing, brief and selected work were captured on December 19, 2026. The FlipClock Display screenshot was updated on December 23. These public mobile screens use a `390 × 844` CSS viewport. The Admin access screenshot is from an earlier isolated runtime.
 
 <table>
   <tr>
@@ -165,14 +165,22 @@ The public mobile screens were captured on December 19, 2026, using a `390 × 84
   </tr>
 </table>
 
+### FlipClock Display · WeatherKit prototype
+
+The interactive preview uses sample forecasts to show changes in light and precipitation. This view is in development.
+
+![Weather over Banff with the rain scene selected](./screenshots/flipclock-prototype.png)
+
 ## App and Trust Surfaces
 
-The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One opens the booking workspace on a separate subdomain. FlipClock Display has a dedicated product page on VMNorth.com. The catalog screenshot is from December 19, 2026. The FlipClock support, privacy and terms screenshots are from November 22.
+The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One has separate links for the product overview, iPhone and iPad download, and studio sign-in. The FlipClock Display page separates the [Mac App Store release](https://vmnorth.com/flipclock) from a [WeatherKit prototype](https://vmnorth.com/flipclock#weather-study). The preview uses demo forecasts and a CC0 photograph by Cam Adams.
+
+The app catalog and the FlipClock support and privacy screenshots were updated on December 23, 2026. The FlipClock terms screenshot is from November 22.
 
 | App | What people can do | Download and help |
 | --- | --- | --- |
-| [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad | Clients find services and book appointments. Teams manage schedules and client records in the [studio workspace](https://booking.vmnorth.com/). | [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy) |
-| [FlipClock Display](https://vmnorth.com/flipclock) · macOS | Turn a Mac display into a fullscreen clock with scheduled launch, custom backgrounds and optional weather. | [Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms) |
+| [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad | Clients find services and book appointments. Teams share a calendar and [sign in](https://booking.vmnorth.com/login) with a passkey or an email code. | [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy) |
+| [FlipClock Display](https://vmnorth.com/flipclock) · macOS | Version 1.2.0 adds scheduled launch, smart exclusions, OLED protection and local backgrounds with Pro. | [Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms) |
 
 <table>
   <tr>

@@ -27,6 +27,8 @@ The work demonstrates end-to-end ownership across product structure, UX, fronten
 | Short interview walkthrough | [Demo Script](./DEMO_SCRIPT.md) |
 | Live product | [vmnorth.com](https://vmnorth.com) |
 
+VM One separates the [iPhone and iPad download](https://apps.apple.com/ca/app/vm-one/id6840408615) from [studio sign-in](https://booking.vmnorth.com/login) by email code or passkey.
+
 ## Interview Framing
 
 > Built a multilingual full-stack product platform with React, TypeScript, Node.js, PostgreSQL, real-time visitor chat, structured lead intake, an installable passkey-first Admin PWA, connected-site controls, analytics, and CI-backed production checks.

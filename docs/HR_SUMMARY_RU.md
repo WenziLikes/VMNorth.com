@@ -20,6 +20,8 @@ VMNorth.com — production-oriented full-stack платформа, а не ма�
 | Короткий сценарий демонстрации | [Demo Script](./DEMO_SCRIPT.md) |
 | Работающий продукт | [vmnorth.com](https://vmnorth.com) |
 
+Для VM One есть отдельные ссылки на [загрузку для iPhone и iPad](https://apps.apple.com/ca/app/vm-one/id6840408615) и [вход в студию](https://booking.vmnorth.com/login) по коду из письма или ключу доступа.
+
 ## Короткая формулировка для интервью
 
 > Я разработал мультиязычную full-stack платформу на React, TypeScript и Node.js с PostgreSQL, realtime-чатом, структурированными лидами, passkey-first Admin PWA, управлением подключёнными сайтами, аналитикой и production-проверками.
