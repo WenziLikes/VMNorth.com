@@ -1,5 +1,7 @@
 # Кратко для HR
 
+VM One 0.1.82 поддерживает вход по ключу доступа или коду из письма на совместимых iPhone и iPad. Из уведомления специалист переходит к назначенной записи.
+
 Это одностраничное описание для русскоязычных рекрутеров и hiring-менеджеров. Полное описание продукта, результаты проверок и скриншоты находятся в основном [README](../README.md).
 
 ## Что это за проект
@@ -14,6 +16,7 @@ VMNorth.com — production-oriented full-stack платформа, а не ма�
 | --- | --- |
 | Возможности продукта и измеримые результаты | [README и Verified Results](../README.md#verified-results) |
 | Приложения для iPhone, iPad и Mac | [VM One и FlipClock Display](../README.md#app-and-trust-surfaces) |
+| Предварительный обзор Mac 1.4.0 | [Бесплатная синхронизация](../screenshots/flipclock-support-sync.png) 11 настроек через iCloud и [расширенный прогноз Pro](../screenshots/flipclock-prototype.png) с демонстрационными данными |
 | Реальные экраны админки и connected sites | [Admin Operations](../README.md#admin-operations) |
 | Потоки данных, безопасность и архитектурные компромиссы | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Безопасная схема production deployment | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |

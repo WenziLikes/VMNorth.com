@@ -1,5 +1,7 @@
 # Canadian Hiring Summary
 
+VM One 0.1.82 supports passkeys and email codes on supported iPhones and iPads. Specialists can open an assigned visit directly from a booking alert.
+
 This is a one-page reviewer brief for Canadian recruiters and hiring managers. The canonical product details, evidence, and screenshots live in the repository [README](../README.md).
 
 ## Fast Summary
@@ -21,6 +23,7 @@ The work demonstrates end-to-end ownership across product structure, UX, fronten
 | --- | --- |
 | Product scope and measured results | [README and verification snapshot](../README.md#verified-results) |
 | Published apps for iPhone, iPad and Mac | [VM One and FlipClock Display](../README.md#app-and-trust-surfaces) |
+| Mac 1.4.0 preview | [Free iCloud sync](../screenshots/flipclock-support-sync.png) for 11 preferences and an [expanded Pro forecast](../screenshots/flipclock-prototype.png) with demo data |
 | Admin PWA and connected-site operations | [Admin screenshots](../README.md#admin-operations) |
 | Data flows, security, and trade-offs | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Production topology and release gates | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |
