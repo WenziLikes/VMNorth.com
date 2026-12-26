@@ -72,7 +72,7 @@ Lighthouse values come from the August local production build and can vary with 
 
 ## Admin Operations
 
-The screenshots below use an isolated local runtime and synthetic `.test` contacts. They contain no production conversations, credentials, or customer data.
+The four workspace screenshots are `1920 × 1080` PNGs from an isolated local runtime with synthetic `.test` contacts. They contain no production conversations, credentials, or customer data.
 
 <table>
   <tr>
