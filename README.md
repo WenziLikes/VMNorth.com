@@ -167,6 +167,17 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
 
 ## December 26 · Catalog and mobile help
 
+### FlipClock Display · Mobile layouts and terms
+
+| December 26 web captures | Desktop | Phone |
+| --- | --- | --- |
+| iPhone and iPad simulator examples | [View](./screenshots/flipclock-devices.png) | [View](./screenshots/flipclock-devices-mobile.png) |
+| Clearing weather and background data | [View](./screenshots/flipclock-privacy-choices.png) | [View](./screenshots/flipclock-privacy-choices-mobile.png) |
+| Mac terms, English edition of November 22 | [View](./screenshots/flipclock-terms.png) | [View](./screenshots/flipclock-terms-mobile.png) |
+
+The [iCloud example](./screenshots/flipclock-support-sync.png) illustrates a simulated connection. [Mobile help](https://vmnorth.com/flipclock/support#iphone) and [privacy controls](https://vmnorth.com/apps/flipclock-display/privacy-choices#mobile-data) cover the preview. The store download is for Mac 1.2.0.
+
+
 [Personal portfolio and policy links](./screenshots/apps-catalog-portfolio.png) · [iPhone and iPad support](./screenshots/flipclock-support-mobile.png) · [Mobile privacy controls](./screenshots/flipclock-privacy-mobile.png)
 
 The catalog links to Viacheslav Murakhin’s personal portfolio. The help pages cover the iPhone and iPad preview. These 390 × 844 captures show the mobile website. The [iPhone and iPad app screenshots](https://github.com/WenziLikes/FlipClock#iphone-and-ipad-preview) are separate.
@@ -181,7 +192,7 @@ The interactive preview uses sample forecasts to show changes in light and preci
 
 The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One has separate links for the product overview, iPhone and iPad download, and studio sign-in. The FlipClock Display page separates the [Mac App Store release](https://vmnorth.com/flipclock) from a [Pro forecast preview](https://vmnorth.com/flipclock#weather-study). The preview uses demo forecasts and a CC0 photograph by Cam Adams.
 
-The app catalog was captured on December 26, 2026. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The FlipClock support and privacy previews were captured on December 26, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). The FlipClock terms screenshot is from November 22.
+The app catalog was captured on December 26, 2026. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The FlipClock support and privacy previews were captured on December 26, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). The terms screenshot was refreshed on December 26. Its November 22 date identifies the Mac terms revision.
 
 | App | What people can do | Download and help |
 | --- | --- | --- |
