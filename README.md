@@ -175,6 +175,8 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
 | Clearing weather and background data | [View](./screenshots/flipclock-privacy-choices.png) | [View](./screenshots/flipclock-privacy-choices-mobile.png) |
 | Mac terms, English edition of November 22 | [View](./screenshots/flipclock-terms.png) | [View](./screenshots/flipclock-terms-mobile.png) |
 
+The support header separates FlipClock 1.2.0 from its macOS 13 minimum requirement. [Desktop](./screenshots/flipclock-support.png) · [Phone](./screenshots/flipclock-support-version-mobile.png). The [Mac 1.4 preview](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-140.jpg) shows the iCloud setting for Mac, iPhone and iPad with simulated sync.
+
 The [iCloud example](./screenshots/flipclock-support-sync.png) illustrates a simulated connection. [Mobile help](https://vmnorth.com/flipclock/support#iphone) and [privacy controls](https://vmnorth.com/apps/flipclock-display/privacy-choices#mobile-data) cover the preview. The store download is for Mac 1.2.0.
 
 
