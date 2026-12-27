@@ -175,7 +175,7 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
 | Clearing weather and background data | [View](./screenshots/flipclock-privacy-choices.png) | [View](./screenshots/flipclock-privacy-choices-mobile.png) |
 | Mac terms, English edition of November 22 | [View](./screenshots/flipclock-terms.png) | [View](./screenshots/flipclock-terms-mobile.png) |
 
-The support header separates FlipClock 1.2.0 from its macOS 13 minimum requirement. [Desktop](./screenshots/flipclock-support.png) · [Phone](./screenshots/flipclock-support-version-mobile.png). The [Mac 1.4 preview](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-140.jpg) shows the iCloud setting for Mac, iPhone and iPad with simulated sync.
+The support header separates FlipClock 1.2.0 from its macOS 13 minimum requirement. [Desktop](./screenshots/flipclock-support.png) · [Phone](./screenshots/flipclock-support-version-mobile.png). The [Mac 1.4 preview](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-140.jpg) shows simulated sync. The [updated setting](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-setting.png) names Mac, iPhone and iPad. Mac build 21 still says “iCloud · Mac + iPhone”.
 
 The [iCloud example](./screenshots/flipclock-support-sync.png) illustrates a simulated connection. [Mobile help](https://vmnorth.com/flipclock/support#iphone) and [privacy controls](https://vmnorth.com/apps/flipclock-display/privacy-choices#mobile-data) cover the preview. The store download is for Mac 1.2.0.
 
@@ -186,7 +186,7 @@ The catalog links to Viacheslav Murakhin’s personal portfolio. The help pages 
 
 ### FlipClock Display · Mac 1.4.0 preview
 
-The interactive preview uses sample forecasts to show changes in light and precipitation. Build 21 is a preview of Mac 1.4.0. A separate 1.1.0 preview covers iPhone and iPad. It adds a movable Pro forecast and free, optional sync for 11 display settings through iCloud Keychain.
+The interactive preview uses sample forecasts to show changes in light and precipitation. The public pages list previews by version. Mac 1.4.0 corresponds to internal build 21 and iPhone and iPad 1.1.0 to build 14. The previews include a movable Pro forecast and free, optional sync for 11 display settings through iCloud Keychain.
 
 ![Weather over Banff with the rain scene selected](./screenshots/flipclock-prototype.png)
 
