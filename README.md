@@ -1,5 +1,7 @@
 # VMNorth.com
 
+**December 27 · FlipClock Pro preview.** [Support gallery](https://vmnorth.com/flipclock/support#pro-preview) · [Desktop](./screenshots/flipclock-pro-desktop.png) · [Phone](./screenshots/flipclock-pro-mobile.png). The images show plan selection with sample prices. The development build introduces sustained wind audio at 15 km/h and stronger gusts from 25 km/h. The public Mac release remains 1.2.0.
+
 **A multilingual full-stack product platform for sales, lead intake, real-time visitor communication, app releases, and secure business operations.**
 
 [Live website](https://vmnorth.com) · [Pricing](https://vmnorth.com/pricing) · [Project brief](https://vmnorth.com/brief) · [Selected work](https://vmnorth.com/work/brand-websites) · [App catalog](https://vmnorth.com/apps) · [Portfolio](https://viacheslavmurakhin.com/projects) · [LinkedIn](https://www.linkedin.com/in/viacheslav-murakhin) · [Email](mailto:hello@vmnorth.com)
