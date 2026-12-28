@@ -8,7 +8,7 @@ Desktop uses 1440 × 960 and mobile uses 390 × 844. The two Pro views capture t
 
 ## Refresh after a site release
 
-Run from the repository root with Node.js 22. Install browser tooling in a temporary directory.
+Use macOS on Apple silicon and Node.js 22 to match the reference browser and font metrics. Run these commands from the repository root. Install browser tooling in a temporary directory.
 
 ```sh
 qa="$(mktemp -d)"
