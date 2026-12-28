@@ -43,3 +43,6 @@ eslint.config.*
 *.log
 
 .DS_Store
+
+# Standalone public documentation check only
+!/.github/flipclock.cjs

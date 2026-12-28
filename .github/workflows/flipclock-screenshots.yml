@@ -1,0 +1,32 @@
+name: FlipClock screenshot freshness
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'screenshots/*flipclock*'
+      - 'screenshots/apps-catalog*'
+      - '.github/flipclock.*'
+      - '.github/workflows/flipclock-screenshots.yml'
+      - 'README.md'
+  schedule:
+    - cron: '37 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned browser tools outside the repository
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qa" --no-save --ignore-scripts playwright@1.58.2
+          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium --only-shell
+      - name: Compare the reviewed PNGs with public pages
+        run: NODE_PATH="$RUNNER_TEMP/qa/node_modules" node .github/flipclock.cjs

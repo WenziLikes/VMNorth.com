@@ -4,7 +4,7 @@
 
 [VM One on desktop](./screenshots/vm-one-product.png) · [Mobile](./screenshots/mobile-vm-one.png) · [FlipClock Display on desktop](./screenshots/flipclock-product.png) · [Mobile](./screenshots/mobile-flipclock.png)
 
-**December 27 · FlipClock Pro preview.** [Support gallery](https://vmnorth.com/flipclock/support#pro-preview) · [Desktop](./screenshots/flipclock-pro-desktop.png) · [Phone](./screenshots/flipclock-pro-mobile.png). Five screenshots show annual plans on Mac, iPad and iPhone, lifetime access on iPhone and the landscape layout. Prices are examples. The development build introduces sustained wind audio at 15 km/h and stronger gusts from 25 km/h. The public Mac release remains 1.2.0.
+**December 28 · FlipClock Pro preview.** [Support gallery](https://vmnorth.com/flipclock/support#pro-preview) · [Desktop](./screenshots/flipclock-pro-desktop.png) · [Phone](./screenshots/flipclock-pro-mobile.png). Five screenshots show annual plans on Mac, iPad and iPhone, lifetime access on iPhone and the landscape layout. Prices are examples. The development build introduces sustained wind audio at 15 km/h and stronger gusts from 25 km/h. The public Mac release remains 1.2.0.
 
 **A multilingual full-stack product platform for sales, lead intake, real-time visitor communication, app releases, and secure business operations.**
 
@@ -175,7 +175,9 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
 
 ### FlipClock Display · Mobile layouts and terms
 
-| December 26 web captures | Desktop | Phone |
+The [device gallery](https://vmnorth.com/flipclock#mobile-preview) and [forecast](https://vmnorth.com/flipclock#weather-preview) use the dark product theme. Help, privacy and terms use the light Studio theme. [GitHub Actions](https://github.com/WenziLikes/VMNorth.com/actions/workflows/flipclock-screenshots.yml) checks 18 FlipClock captures and two catalog views against the public site daily. [How to refresh the screenshots](./docs/SCREENSHOTS.md)
+
+| December 28 web captures | Desktop | Phone |
 | --- | --- | --- |
 | iPhone and iPad simulator examples | [View](./screenshots/flipclock-devices.png) | [View](./screenshots/flipclock-devices-mobile.png) |
 | Clearing weather and background data | [View](./screenshots/flipclock-privacy-choices.png) | [View](./screenshots/flipclock-privacy-choices-mobile.png) |
@@ -183,7 +185,7 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
 
 The support header separates FlipClock 1.2.0 from its macOS 13 minimum requirement. [Desktop](./screenshots/flipclock-support.png) · [Phone](./screenshots/flipclock-support-version-mobile.png). The [Mac 1.4 preview](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-140.jpg) shows simulated sync. The [updated setting](https://github.com/WenziLikes/FlipClock/blob/main/screenshots/icloud-setting.png) names Mac, iPhone and iPad. Mac build 21 still says “iCloud · Mac + iPhone”.
 
-The [iCloud example](./screenshots/flipclock-support-sync.png) illustrates a simulated connection. [Mobile help](https://vmnorth.com/flipclock/support#iphone) and [privacy controls](https://vmnorth.com/apps/flipclock-display/privacy-choices#mobile-data) cover the preview. The store download is for Mac 1.2.0.
+The [iCloud setup guide](./screenshots/flipclock-support-sync.png) explains how to enable sync and links to a simulated connection. [Mobile help](https://vmnorth.com/flipclock/support#iphone) and [privacy controls](https://vmnorth.com/apps/flipclock-display/privacy-choices#mobile-data) cover the preview. The store download is for Mac 1.2.0.
 
 
 [Personal portfolio and policy links](./screenshots/apps-catalog-portfolio.png) · [iPhone and iPad support](./screenshots/flipclock-support-mobile.png) · [Mobile privacy controls](./screenshots/flipclock-privacy-mobile.png)
@@ -200,7 +202,7 @@ The interactive preview uses sample forecasts to show changes in light and preci
 
 The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One has separate links for the product overview, iPhone and iPad download, and studio sign-in. The FlipClock Display page separates the [Mac App Store release](https://vmnorth.com/flipclock) from a [Pro forecast preview](https://vmnorth.com/flipclock#weather-preview). The preview uses demo forecasts and a CC0 photograph by Cam Adams.
 
-The app catalog was captured on December 28, 2026 UTC. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The FlipClock support and privacy previews were captured on December 26, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). The terms screenshot was refreshed on December 26. Its November 22 date identifies the Mac terms revision.
+The app catalog was captured on December 28, 2026 UTC. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The same session covered support and privacy, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). November 22 is the effective date of the Mac terms.
 
 | App | What people can do | Download and help |
 | --- | --- | --- |
