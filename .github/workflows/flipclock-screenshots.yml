@@ -15,8 +15,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    # Match the capture platform so font metrics and line breaks are stable.
-    runs-on: macos-26
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -28,6 +27,6 @@ jobs:
       - name: Install pinned browser tools outside the repository
         run: |
           npm install --prefix "$RUNNER_TEMP/qa" --no-save --ignore-scripts playwright@1.58.2
-          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install chromium --only-shell
+          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium --only-shell
       - name: Compare the reviewed PNGs with public pages
         run: NODE_PATH="$RUNNER_TEMP/qa/node_modules" node .github/flipclock.cjs

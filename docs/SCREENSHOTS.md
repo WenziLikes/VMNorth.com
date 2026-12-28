@@ -8,22 +8,20 @@ Desktop uses 1440 × 960 and mobile uses 390 × 844. The two Pro views capture t
 
 ## Refresh after a site release
 
-Use macOS on Apple silicon and Node.js 22 to match the reference browser and font metrics. Run these commands from the repository root. Install browser tooling in a temporary directory.
+Start [Prepare FlipClock screenshots for review](https://github.com/WenziLikes/VMNorth.com/actions/workflows/flipclock-capture.yml) on main. It captures the same public pages twice on Ubuntu 24.04 using Playwright 1.58.2 and Chromium. The second run checks the first. The workflow stores the gallery for three days and has read-only repository access.
+
+Download the `flipclock-gallery` artifact. Review the PNGs against the public pages, especially the release version, gallery and mobile headings. Copy the reviewed files from `screenshots/` to the corresponding folder here and place `flipclock.json` in `.github/`. Update the capture dates and captions in the README. Commit the screenshots and manifest together. The daily workflow also runs on that push.
+
+## Local verification
+
+For matching font metrics, use the same Ubuntu runner image and Node.js 22 as the workflow. Other operating systems can produce different line breaks. Run from the repository root.
 
 ```sh
 qa="$(mktemp -d)"
 npm install --prefix "$qa" --no-save --ignore-scripts playwright@1.58.2
-"$qa/node_modules/.bin/playwright" install chromium --only-shell
+"$qa/node_modules/.bin/playwright" install --with-deps chromium --only-shell
 export NODE_PATH="$qa/node_modules"
 node .github/flipclock.cjs
 ```
 
-Check any reported differences on the live page first. If they are intentional, run the following commands.
-
-```sh
-node .github/flipclock.cjs --refresh
-node .github/flipclock.cjs
-git diff --stat
-```
-
-Review the resulting images, update capture dates and captions in the README, and commit the PNGs together with the manifest. A timeout or an unavailable page warrants a retry before refreshing.
+If a page is unavailable, retry before refreshing. To regenerate the captures in a clean checkout, add `--refresh` and review the result before committing.
