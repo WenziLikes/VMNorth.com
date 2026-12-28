@@ -1,5 +1,9 @@
 # VMNorth.com
 
+**December 28, 2026 UTC · Product pages.** [VM One](https://vmnorth.com/vm-one) and [FlipClock Display](https://vmnorth.com/flipclock) now open within VMNorth in English, French, Spanish and Russian. The studio and the [portfolio](https://viacheslavmurakhin.com/projects) share release details and galleries. The portfolio adds personal engineering notes.
+
+[VM One on desktop](./screenshots/vm-one-product.png) · [Mobile](./screenshots/mobile-vm-one.png) · [FlipClock Display on desktop](./screenshots/flipclock-product.png) · [Mobile](./screenshots/mobile-flipclock.png)
+
 **December 27 · FlipClock Pro preview.** [Support gallery](https://vmnorth.com/flipclock/support#pro-preview) · [Desktop](./screenshots/flipclock-pro-desktop.png) · [Phone](./screenshots/flipclock-pro-mobile.png). Five screenshots show annual plans on Mac, iPad and iPhone, lifetime access on iPhone and the landscape layout. Prices are examples. The development build introduces sustained wind audio at 15 km/h and stronger gusts from 25 km/h. The public Mac release remains 1.2.0.
 
 **A multilingual full-stack product platform for sales, lead intake, real-time visitor communication, app releases, and secure business operations.**
@@ -107,7 +111,7 @@ The workspace is entered through passkey-first authentication, with TOTP and one
 
 ## Selected Public Screens
 
-Pricing and the brief were captured at `1280 × 900` and selected work at `1440 × 960` from the December 19, 2026 local production build. The FlipClock Display preview was captured on December 26 at `1440 × 960`.
+Pricing and the brief were captured at `1280 × 900` and selected work at `1440 × 960` from the December 19, 2026 local production build. The FlipClock Display preview was captured on December 28 UTC at `1440 × 960`.
 
 <table>
   <tr>
@@ -134,7 +138,7 @@ Pricing and the brief were captured at `1280 × 900` and selected work at `1440 
 
 ## Mobile Experience
 
-The homepage, pricing, brief and selected work were captured on December 19, 2026. The FlipClock Display preview was captured on December 26. These public mobile screens use a `390 × 844` CSS viewport. The Admin access screenshot is from an earlier isolated runtime.
+The homepage, pricing, brief and selected work were captured on December 19, 2026. The FlipClock Display preview was captured on December 28 UTC. These public mobile screens use a `390 × 844` CSS viewport. The Admin access screenshot is from an earlier isolated runtime.
 
 <table>
   <tr>
@@ -167,7 +171,7 @@ The homepage, pricing, brief and selected work were captured on December 19, 202
   </tr>
 </table>
 
-## December 26 · Catalog and mobile help
+## Catalog and mobile help
 
 ### FlipClock Display · Mobile layouts and terms
 
@@ -194,13 +198,13 @@ The interactive preview uses sample forecasts to show changes in light and preci
 
 ## App and Trust Surfaces
 
-The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One has separate links for the product overview, iPhone and iPad download, and studio sign-in. The FlipClock Display page separates the [Mac App Store release](https://vmnorth.com/flipclock) from a [Pro forecast preview](https://vmnorth.com/flipclock#weather-study). The preview uses demo forecasts and a CC0 photograph by Cam Adams.
+The [app catalog](https://vmnorth.com/apps) connects each app to its own product, support and privacy pages. VM One has separate links for the product overview, iPhone and iPad download, and studio sign-in. The FlipClock Display page separates the [Mac App Store release](https://vmnorth.com/flipclock) from a [Pro forecast preview](https://vmnorth.com/flipclock#weather-preview). The preview uses demo forecasts and a CC0 photograph by Cam Adams.
 
-The app catalog was captured on December 26, 2026. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The FlipClock support and privacy previews were captured on December 26, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). The terms screenshot was refreshed on December 26. Its November 22 date identifies the Mac terms revision.
+The app catalog was captured on December 28, 2026 UTC. It links to Viacheslav Murakhin’s personal projects and their own privacy and copyright pages. The FlipClock support and privacy previews were captured on December 26, including [iCloud setup](./screenshots/flipclock-support-sync.png) and [what sync shares](./screenshots/flipclock-privacy-sync.png). The terms screenshot was refreshed on December 26. Its November 22 date identifies the Mac terms revision.
 
 | App | What people can do | Download and help |
 | --- | --- | --- |
-| [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad | Clients find services and book appointments. In 0.1.82, teams can [sign in](https://booking.vmnorth.com/login) with a passkey or email code on supported devices. Alerts open the assigned visit. | [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy) |
+| [VM One](https://vmnorth.com/vm-one) · iPhone and iPad | Clients find services and book appointments. Teams can [sign in](https://booking.vmnorth.com/login) with a passkey or email code on supported devices. Version 0.1.83 fixes older alerts that could open the app without showing the visit. | [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy) |
 | [FlipClock Display](https://vmnorth.com/flipclock) · macOS | Version 1.2.0 adds scheduled launch, smart exclusions, OLED protection and local backgrounds with Pro. | [Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms) |
 
 <table>

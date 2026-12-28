@@ -1,6 +1,6 @@
 # Canadian Hiring Summary
 
-VM One 0.1.82 supports passkeys and email codes on supported iPhones and iPads. Specialists can open an assigned visit directly from a booking alert.
+[VM One 0.1.83](https://vmnorth.com/vm-one) now opens the correct visit from older notifications. The app supports passkeys and email codes on supported iPhones and iPads. Specialists can open an assigned visit directly from a booking alert.
 
 This is a one-page reviewer brief for Canadian recruiters and hiring managers. The canonical product details, evidence, and screenshots live in the repository [README](../README.md).
 
