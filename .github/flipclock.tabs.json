@@ -1,0 +1,17 @@
+{
+  "clock": {
+    "file": "flipclock-clock-140-c69c481a.png",
+    "sha256": "c69c481a66d40e3da32ff53acf7eddaeb185c1f606ffb7fdffc573e3916a969e",
+    "github": "product-hero.png"
+  },
+  "schedule": {
+    "file": "flipclock-schedule-140-903470e6.png",
+    "sha256": "903470e68743c76ac82a342c98b491f39164431127a6ee77f6c61879996acaec",
+    "github": "schedule.png"
+  },
+  "background": {
+    "file": "flipclock-background-140-ddec4aba.png",
+    "sha256": "ddec4aba2083471f32fc3ed43df1030c10b783c1f45f6b73416e6f01e78625fd",
+    "github": "background.png"
+  }
+}

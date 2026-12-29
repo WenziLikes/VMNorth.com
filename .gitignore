@@ -46,3 +46,4 @@ eslint.config.*
 
 # Standalone public documentation check only
 !/.github/flipclock.cjs
+!/.github/flipclock.tabs.cjs

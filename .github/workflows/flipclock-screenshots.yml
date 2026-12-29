@@ -30,3 +30,6 @@ jobs:
           "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium --only-shell
       - name: Compare the reviewed PNGs with public pages
         run: NODE_PATH="$RUNNER_TEMP/qa/node_modules" node .github/flipclock.cjs
+      - name: Compare all interactive Mac previews on both sites with FlipClock on GitHub
+        if: success() || failure()
+        run: NODE_PATH="$RUNNER_TEMP/qa/node_modules" node .github/flipclock.tabs.cjs
