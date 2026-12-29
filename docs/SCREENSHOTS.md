@@ -10,6 +10,8 @@ Desktop uses 1440 × 960 and mobile uses 390 × 844. The two Pro views capture t
 
 The [tab check](../.github/flipclock.tabs.cjs) opens Clock, Schedule, Background · Pro and Clock again. It tests VMNorth in English, French, Spanish and Russian and the portfolio in English at 390 and 1440 pixels. It verifies the preview and store labels, selected button, full-size link, dimensions, alternate text and SHA-256 digest against the [reviewed files](../.github/flipclock.tabs.json) and the [FlipClock repository](https://github.com/WenziLikes/FlipClock#mac-140-gallery).
 
+If the portfolio returns HTTP 403 to a GitHub runner, the log identifies the fallback. The check requires successful Cloudflare Pages deployment and Playwright production tests for the same main commit. It also checks all three images in that commit against their hashes and the tested button assignments. This does not verify the live portfolio DOM during a 403. Run the tab check locally to exercise both public sites directly. All other failures remain errors.
+
 The screenshots use the 1.4.0 development interface with a fixed time, simulated macOS capabilities and test Pro access. When the gallery changes, publish the three reviewed images from the shared portfolio source and refresh the three digests and file names together. Replacing the page captures alone leaves this check unchanged.
 
 ## Refresh after a site release

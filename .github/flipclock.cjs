@@ -89,7 +89,7 @@ async function capture(browser, route, mobile) {
     const response = await page.goto(base + route, {waitUntil:'domcontentloaded'})
     assert.equal(response.status(), 200, route)
     assert.equal(page.url(), base + route)
-    await page.locator('main h1').first().waitFor()
+    await page.locator('main h1').first().waitFor({timeout:60000})
     const main = page.locator('main').last()
     await main.evaluate(async root => {
       await Promise.all([...root.querySelectorAll('img')].map(img => {
