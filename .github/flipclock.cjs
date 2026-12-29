@@ -12,7 +12,9 @@ const expected = refresh ? {} : JSON.parse(fs.readFileSync(manifest))
 const files = new Map()
 const problems = []
 const routes = {
+  '/vm-one': [['vm-one-alerts-desktop', 'vm-one-alerts-mobile', '#studio-alerts']],
   '/flipclock': [
+    ['flipclock-themes-desktop', 'flipclock-themes-mobile', '#pro-themes'],
     ['flipclock-product', 'mobile-flipclock'],
     ['flipclock-devices', 'flipclock-devices-mobile', '#mobile-preview'],
     ['flipclock-prototype', null, 'section[aria-labelledby="weather-preview"]']
@@ -34,7 +36,7 @@ const routes = {
   ],
   '/apps': [['apps-catalog', null], [null, 'apps-catalog-portfolio', 'main a[href="https://viacheslavmurakhin.com/privacy"]']]
 }
-const tracked = fs.readdirSync(dir).filter(n => /flipclock|^apps-catalog/.test(n)).sort()
+const tracked = fs.readdirSync(dir).filter(n => /flipclock|^apps-catalog|^vm-one-alerts/.test(n)).sort()
 const names = Object.values(routes).flat().flatMap(([a,b]) => [a,b]).filter(Boolean).map(n => n+'.png').sort()
 assert.equal(new Set(names).size, names.length)
 if (!refresh) {
@@ -101,6 +103,19 @@ async function capture(browser, route, mobile) {
     await page.waitForTimeout(500)
     if (route === '/flipclock' || route === '/flipclock/support') {
       assert.equal(await page.locator('#pro-preview a img').count(), 5, route)
+      const links = await page.locator('#pro-themes a img').evaluateAll(images =>
+        images.map(img => img.src === img.closest('a').href ? img.src : ''))
+      assert.equal(links.length, 4)
+      assert.equal(new Set(links).size, 4)
+      assert(links.every(url => url.endsWith('-110-b15.webp')))
+      if (route === '/flipclock') {
+        assert.equal(await page.locator('video').getAttribute('poster'), '/flipclock-media/flipclock-poster-140.png')
+        assert.equal(await page.locator('video source').getAttribute('src'), '/flipclock-media/flipclock-preview-140.mp4')
+      }
+    }
+    if (route === '/vm-one') {
+      assert.match(await page.locator('#studio-alerts').innerText(), /0\.1\.83 \(153\)/)
+      assert.equal(await page.locator('#studio-alerts a img[src$="-153.webp"]').count(), 2)
     }
     const content = await main.evaluate(root => ({
       text: root.innerText.replace(/\s+/g,' ').trim(),
@@ -112,7 +127,7 @@ async function capture(browser, route, mobile) {
       })
     }))
     for (const img of content.images) img.push(await digest(page, img[0]))
-    if (!['/apps','/flipclock'].includes(route)) {
+    if (!['/apps','/flipclock','/vm-one'].includes(route)) {
       const og = await page.locator('meta[property="og:image"]').getAttribute('content')
       const sha = await digest(page, og)
       assert.equal(og, base+'/og/flipclock-display-product-'+sha.slice(0,8)+'.png')
@@ -125,7 +140,7 @@ async function capture(browser, route, mobile) {
       const stem = mobile ? phone : desktop
       if (!stem) continue
       const name = stem + '.png'
-      const gallery = selector === '#pro-preview'
+      const gallery = ['#pro-preview','#pro-themes','#studio-alerts'].includes(selector)
       if (gallery) await page.setViewportSize({width, height:2000})
       const target = selector && page.locator(selector).first()
       if (target) {

@@ -196,9 +196,14 @@ The catalog links to Viacheslav Murakhin’s personal portfolio. The help pages 
 
 ### FlipClock Display · Mac 1.4.0 preview
 
-The interactive preview uses sample forecasts to show changes in light and precipitation. The public pages list previews by version. Mac 1.4.0 corresponds to internal build 21 and iPhone and iPad 1.1.0 to build 14. The previews include a movable Pro forecast and free, optional sync for 11 display settings through iCloud Keychain.
+The interactive preview uses sample forecasts to show changes in light and precipitation. The public pages list previews by version. Mac 1.4.0 corresponds to internal build 21 and iPhone and iPad 1.1.0 to build 15. The previews include a movable Pro forecast and free, optional sync for 11 display settings through iCloud Keychain.
 
 ![Weather over Banff with the rain scene selected](./screenshots/flipclock-prototype.png)
+
+### Mobile product galleries
+
+- [FlipClock 1.1.0 (15)](https://vmnorth.com/flipclock#pro-themes) shows theme access on iPhone and iPad before and after activating Pro. [Desktop](screenshots/flipclock-themes-desktop.png) · [Phone](screenshots/flipclock-themes-mobile.png) · [Mac 1.4.0 video](https://vmnorth.com/flipclock-media/flipclock-preview-140.mp4)
+- [VM One 0.1.83 (153)](https://vmnorth.com/vm-one#studio-alerts) shows sign-in and a simulated booking notification leading to a sample consultation. [Desktop](screenshots/vm-one-alerts-desktop.png) · [Phone](screenshots/vm-one-alerts-mobile.png)
 
 ## App and Trust Surfaces
 

@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'screenshots/*flipclock*'
+      - 'screenshots/vm-one-alerts-*'
       - 'screenshots/apps-catalog*'
       - '.github/flipclock.*'
       - '.github/workflows/flipclock-screenshots.yml'

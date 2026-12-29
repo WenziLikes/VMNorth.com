@@ -1,8 +1,10 @@
-# FlipClock web screenshots
+# FlipClock and VM One web screenshots
+
+The checks include four Free and Pro theme captures on each FlipClock page, the versioned video and poster URLs, and the two VM One 0.1.83 (153) studio screens.
 
 The [freshness check](https://github.com/WenziLikes/VMNorth.com/actions/workflows/flipclock-screenshots.yml) runs daily at 10:37 UTC, on relevant pushes to main and on manual runs. It only reads public pages and never publishes images.
 
-The [manifest](../.github/flipclock.json) identifies each PNG, route, section, dimensions and hashes. The check verifies the file list and PNG bytes, then opens six English pages in Chromium. It compares visible copy, links, selected styles and image contents, checks that both Pro galleries contain five images, and verifies versioned link previews on the help and legal pages. A coarse visual comparison catches layout changes while allowing minor font differences.
+The [manifest](../.github/flipclock.json) identifies each PNG, route, section, dimensions and hashes. The check verifies the file list and PNG bytes, then opens seven English pages in Chromium. It compares visible copy, links, selected styles and image contents, checks that both Pro galleries contain five images, and verifies versioned link previews on the help and legal pages. A coarse visual comparison catches layout changes while allowing minor font differences.
 
 Desktop uses 1440 × 960 and mobile uses 390 × 844. The two Pro views capture the entire gallery. Floating chat and brief controls are hidden during capture so they do not cover the text. The date inside the example clock and the effective dates of policies belong to those pages.
 
