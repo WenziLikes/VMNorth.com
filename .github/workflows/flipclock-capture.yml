@@ -24,7 +24,7 @@ jobs:
       - name: Package only the public screenshots and manifest
         run: |
           mkdir -p "$RUNNER_TEMP/gallery/screenshots"
-          cp screenshots/*flipclock*.png screenshots/apps-catalog*.png "$RUNNER_TEMP/gallery/screenshots/"
+          cp screenshots/*flipclock*.png screenshots/apps-catalog*.png screenshots/vm-one-alerts-*.png "$RUNNER_TEMP/gallery/screenshots/"
           cp .github/flipclock.json "$RUNNER_TEMP/gallery/"
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
