@@ -16,7 +16,7 @@ The public package includes measured verification results, real product screens,
 4. Show the [Admin Operations](../README.md#admin-operations) screenshots: overview, multi-site inbox, connected-site controls, and system health. The screenshots use synthetic data.
 5. Explain that `admin.vmnorth.com` is an installable PWA sharing the protected backend, database, and authentication boundary with the public product.
 6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL and JSON storage, and how the two frontend hosts share the API.
-7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
+7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that application CI and production monitoring run in the private source repository.
 
 Open the [app catalog](https://vmnorth.com/apps) and switch languages. Check that the three products keep their own links.
 

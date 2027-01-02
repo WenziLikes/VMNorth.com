@@ -277,9 +277,9 @@ Read [Architecture Overview](./docs/ARCHITECTURE_OVERVIEW.md) for data flows, se
 
 ## CI and Source Access
 
-**CI and production monitoring run in the private source repository.** The private pipeline covers security audit, environment validation, linting, tests, frontend and server type checks, production builds, performance budgets, layout/locale checks, built-server smoke checks, and scheduled production monitoring.
+**Application CI and production monitoring run in the private source repository.** The private pipeline covers security audit, environment validation, linting, tests, frontend and server type checks, production builds, performance budgets, layout/locale checks, built-server smoke checks, and scheduled production monitoring.
 
-This public repository intentionally contains no workflows or source code. A private source walkthrough can be arranged for a serious hiring or technical-review conversation without sharing production credentials, customer data, or operational secrets.
+This public repository runs [gallery checks](docs/SCREENSHOTS.md) on read-only public pages. The [January 2 run](https://github.com/WenziLikes/VMNorth.com/actions/runs/53342413463) verified the captured pages and the interactive Mac gallery on both sites. A private source walkthrough can be arranged for a serious hiring or technical-review conversation without sharing production credentials, customer data, or operational secrets.
 
 ## Contact
 

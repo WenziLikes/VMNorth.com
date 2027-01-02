@@ -44,7 +44,7 @@ vmnorth.com / admin.vmnorth.com
 
 ## Release Gates
 
-**CI and production monitoring run in the private source repository.** The public portfolio repository contains no workflow definitions and does not deploy production.
+**Application CI and production monitoring run in the private source repository.** The public repository runs [screenshot and gallery checks](SCREENSHOTS.md). Deploying VMNorth requires the separate private site build. Portfolio publishes its own pages through Cloudflare Pages.
 
 Before a release can be promoted, the private pipeline checks:
 

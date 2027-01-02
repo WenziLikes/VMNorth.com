@@ -159,7 +159,7 @@ JSON storage is not treated as a replacement for a relational database. It is us
 
 The production topology uses Cloudflare at the public edge, Caddy for HTTPS and routing, a Node.js application container, PostgreSQL, persistent runtime storage, and external object/email providers where configured.
 
-**CI and production monitoring run in the private source repository.** The public presentation repository intentionally has no GitHub Actions workflows. The private pipeline covers security audit, environment validation, linting, tests, frontend and server type checks, production builds, performance budgets, responsive/locale checks, built-server smoke checks, and scheduled production monitoring.
+**Application CI and production monitoring run in the private source repository.** Public GitHub Actions verify [screenshots and gallery tabs](SCREENSHOTS.md) against the live pages. The private pipeline covers security audit, environment validation, linting, tests, frontend and server type checks, production builds, performance budgets, responsive/locale checks, built-server smoke checks, and scheduled production monitoring.
 
 See [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) for a sanitized release topology and recovery model.
 
