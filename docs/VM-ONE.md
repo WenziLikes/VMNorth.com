@@ -1,5 +1,7 @@
 # VM One for clients and studios
 
+[GitHub project](https://github.com/WenziLikes/VMOne) · [34 screenshots](https://github.com/WenziLikes/VMOne/blob/main/GALLERY.md) · [Client guide](https://github.com/WenziLikes/VMOne/blob/main/BOOKING.md) · [Studio guide](https://github.com/WenziLikes/VMOne/blob/main/STUDIO.md)
+
 [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Product](https://vmnorth.com/vm-one) · [Studio sign-in](https://booking.vmnorth.com/login) · [Support](https://vmnorth.com/vm-one/support) · [Privacy](https://vmnorth.com/vm-one/privacy) · [Terms](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
 **0.1.84 (154) · December 30, 2026 UTC · iOS and iPadOS 16.4+**

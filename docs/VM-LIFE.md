@@ -1,5 +1,7 @@
 # VM Life for iPhone and the web
 
+[GitHub project](https://github.com/WenziLikes/VMLife) · [17 screenshots](https://github.com/WenziLikes/VMLife/blob/main/GALLERY.md) · [User guide](https://github.com/WenziLikes/VMLife/blob/main/GUIDE.md) · [Build notes](https://github.com/WenziLikes/VMLife/blob/main/PREVIEW.md)
+
 [Private preview](https://vmnorth.com/vm-life) · [Engineering notes](https://viacheslavmurakhin.com/vm-life) · [Support](https://vmnorth.com/vm-life/support) · [Privacy](https://vmnorth.com/vm-life/privacy) · [Terms](https://vmnorth.com/vm-life/terms)
 
 **January 2, 2027 · Private pilot · iOS 17 or later.** The five English app screens use sample records from build 38. Build 39 is the last documented TestFlight candidate. The changes below are in local builds 40 and 41 of version 1.0. They require a matching server and have not been distributed to pilot users.

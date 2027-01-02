@@ -4,8 +4,8 @@
 
 | Product | Current status | Guide |
 | --- | --- | --- |
-| [VM Life](https://vmnorth.com/vm-life) | Private iPhone pilot. Local builds 40 and 41 add bill scanning, family tasks, widgets and a 30-day outlook. | [All 18 changes and testing limits](docs/VM-LIFE.md) |
-| [VM One](https://vmnorth.com/vm-one) | Version 0.1.84 adds multilingual help before sign-in on iPhone and iPad. | [Booking, Settings and studio guide](docs/VM-ONE.md) |
+| [VM Life](https://vmnorth.com/vm-life) | Private iPhone pilot. Local builds 40 and 41 add bill scanning, family tasks, widgets and a 30-day outlook. | [Project and screenshots](https://github.com/WenziLikes/VMLife) · [All 18 changes and testing limits](docs/VM-LIFE.md) |
+| [VM One](https://vmnorth.com/vm-one) | Version 0.1.84 adds multilingual help before sign-in on iPhone and iPad. | [Project and screenshots](https://github.com/WenziLikes/VMOne) · [Booking, Settings and studio guide](docs/VM-ONE.md) |
 | [FlipClock Display](https://vmnorth.com/flipclock) | Mac 1.2.0 and iPhone and iPad 1.1.0 are available. New widgets and extended sync are in testing. | [Release history](https://github.com/WenziLikes/FlipClock/blob/main/CHANGELOG.md) · [Build 34](https://github.com/WenziLikes/FlipClock/blob/main/PREVIEW.md) |
 
 The studio presents all three products in English, French, Spanish and Russian. The portfolio adds engineering notes. [VM Life on desktop](screenshots/vm-life-product.png) · [Mobile](screenshots/mobile-vm-life.png) · [Widget gallery](screenshots/widget-gallery.png) · [On mobile](screenshots/widget-gallery-mobile.png)
