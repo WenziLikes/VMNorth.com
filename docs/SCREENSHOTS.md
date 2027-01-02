@@ -2,7 +2,7 @@
 
 [VM Life overview](../screenshots/vm-life-product.png) · [VM Life builds](../screenshots/life-builds.png) · [VM One release](../screenshots/one-release.png) · [FlipClock widgets](../screenshots/widget-gallery.png)
 
-The January 2 gallery includes 24 verified captures from [GitHub Actions](https://github.com/WenziLikes/VMNorth.com/actions/runs/53341735753). Ten additional public captures show the VM Life and VM One overviews and the three new sections at desktop and phone widths. These additional images are reviewed separately from the daily manifest.
+The January 2 gallery includes 24 verified captures from [GitHub Actions](https://github.com/WenziLikes/VMNorth.com/actions/runs/53346325528). The [app catalog](https://vmnorth.com/apps) and each app overview now link to the corresponding GitHub documentation. Ten additional public captures show the VM Life and VM One overviews and the three new sections at desktop and phone widths. These additional images are reviewed separately from the daily manifest.
 
 The checks include four Free and Pro theme captures on each FlipClock page, the versioned video and poster URLs, and the two VM One 0.1.83 (153) studio screens.
 

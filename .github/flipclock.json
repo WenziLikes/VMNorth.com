@@ -4,23 +4,23 @@
     "selector": "main a[href=\"https://viacheslavmurakhin.com/privacy\"]",
     "width": 390,
     "height": 844,
-    "fingerprint": "6836c3398314bf8eb0c0f3d868500c819edfeb62e42769bd618028e07bc8c708",
-    "png": "c88e53d3e1ba1dd6fd8d345f6c2662323cbe3abdc1346fcae7df1bf2a095950b"
+    "fingerprint": "d4b502ee858d3b8cf320c517c9c4c9620398dab922fff8529d96372f84407d9d",
+    "png": "35579f910271a947ced9748fd2121c4b99d984f4d71a3cbfed28fb7e0ae52682"
   },
   "apps-catalog.png": {
     "route": "/apps",
     "selector": null,
     "width": 1440,
     "height": 960,
-    "fingerprint": "03301f19e07d0f8382c9bb28def520ecb07f5264fdb455801f555703395fd8be",
-    "png": "68ab4f104c837da310d3f7611bc288a6474bc2d0676723ef1f5874bf261aca8f"
+    "fingerprint": "37e809b07b96923b449f4b91d2946889c1fd1cab53fc0f306bd1679f9df84d7c",
+    "png": "57164d4926055f941380f2712c5e98b6bda466f0222493f35ec2012c65ea0729"
   },
   "flipclock-devices-mobile.png": {
     "route": "/flipclock",
     "selector": "#mobile-preview",
     "width": 390,
     "height": 2000,
-    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
+    "fingerprint": "3ff84d3e27916d5eaffd05952e31e7daee1fbd7b969ce18da40c34fca4623fd8",
     "png": "72e8b41958d69b44e7d1d3c155fbd156133341ef594a2084422b720f7c50cdf6"
   },
   "flipclock-devices.png": {
@@ -28,7 +28,7 @@
     "selector": "#mobile-preview",
     "width": 1440,
     "height": 2000,
-    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "fingerprint": "7fda31a29855f7df179366a207733608067f413dc6c47e2f7f8a7d36862188e0",
     "png": "07e69688c653c0969e907a6148e38ab8cf41242daa732410401d24a73d11b0a9"
   },
   "flipclock-privacy-choices-mobile.png": {
@@ -92,15 +92,15 @@
     "selector": null,
     "width": 1440,
     "height": 2000,
-    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
-    "png": "0350101f05d0ea261f61e79a642420e40dded928b4ed2236bacafb1839dd73fc"
+    "fingerprint": "7fda31a29855f7df179366a207733608067f413dc6c47e2f7f8a7d36862188e0",
+    "png": "1dba555398eb769226253480e1323a91c23a40eacbe122e2f208715818b2283f"
   },
   "flipclock-prototype.png": {
     "route": "/flipclock",
     "selector": "section[aria-labelledby=\"weather-preview\"]",
     "width": 1440,
     "height": 2000,
-    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "fingerprint": "7fda31a29855f7df179366a207733608067f413dc6c47e2f7f8a7d36862188e0",
     "png": "bc02fcae91afc443999e19e29f91be2075f87168681f88005da59d90468135b8"
   },
   "flipclock-support-mobile.png": {
@@ -156,7 +156,7 @@
     "selector": "#pro-themes",
     "width": 1180,
     "height": 606,
-    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "fingerprint": "7fda31a29855f7df179366a207733608067f413dc6c47e2f7f8a7d36862188e0",
     "png": "a8a1adecb48472fcba5d89b3a5e95e46d814644cb234159a62122ac8c7d8d95a"
   },
   "flipclock-themes-mobile.png": {
@@ -164,7 +164,7 @@
     "selector": "#pro-themes",
     "width": 366,
     "height": 864,
-    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
+    "fingerprint": "3ff84d3e27916d5eaffd05952e31e7daee1fbd7b969ce18da40c34fca4623fd8",
     "png": "4ab67d8ce8e63ea92d93dba9346c680cc04970f91664183f85a1e7d1726b5a8d"
   },
   "mobile-flipclock.png": {
@@ -172,15 +172,15 @@
     "selector": null,
     "width": 390,
     "height": 2000,
-    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
-    "png": "539dad2ea58ce3fb8afd5f8a1b871beaed41f90811d28021009e6034575ac646"
+    "fingerprint": "3ff84d3e27916d5eaffd05952e31e7daee1fbd7b969ce18da40c34fca4623fd8",
+    "png": "4462506d8128432d3c97bcdc4299d14b414e28f59adda23a331b877dddd72115"
   },
   "vm-one-alerts-desktop.png": {
     "route": "/vm-one",
     "selector": "#studio-alerts",
     "width": 1180,
     "height": 707,
-    "fingerprint": "513478de4ae085da127f5da9585e52acece2eb8b2ccd7de785dfab8be6d83dd1",
+    "fingerprint": "a3d37278e679aa54d94456cfb12bce7703e3d76c350eb466341e2f8845effd81",
     "png": "b5af399d1eb75a0e80e90a28f6b63eda1b8ab2e704b1f77d2825572f946fa9f0"
   },
   "vm-one-alerts-mobile.png": {
@@ -188,7 +188,7 @@
     "selector": "#studio-alerts",
     "width": 366,
     "height": 734,
-    "fingerprint": "f24448df55bac3112c669d16be13d08d61d8d4c34efed69f3ce25c25108de7ef",
+    "fingerprint": "edb6eb0cd0dffaedbd479d4e523b4c11aabce9f3418dabac51728a58c5fa461b",
     "png": "f5e45b28542ccbc020a2f698349009b246edd8f13e2e458192c748f107714c12"
   }
 }
