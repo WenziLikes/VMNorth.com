@@ -1,6 +1,6 @@
 # Кратко для HR
 
-[VM One 0.1.83](https://vmnorth.com/ru/vm-one) теперь открывает нужную запись и из старых уведомлений. Приложение поддерживает вход по ключу доступа или коду из письма на совместимых iPhone и iPad. Из уведомления специалист переходит к назначенной записи.
+[VM One 0.1.84](VM-ONE.md) открывает справку на четырёх языках до входа. FlipClock вышел на iPhone и iPad в версии 1.1.0, на Mac доступна 1.2.0. В [закрытом пилоте VM Life](VM-LIFE.md) отдельно показаны локальные сборки 40 и 41 со сканированием счетов, семейными задачами и виджетами.
 
 Это одностраничное описание для русскоязычных рекрутеров и hiring-менеджеров. Полное описание продукта, результаты проверок и скриншоты находятся в основном [README](../README.md).
 
@@ -16,7 +16,7 @@ VMNorth.com — production-oriented full-stack платформа, а не ма�
 | --- | --- |
 | Возможности продукта и измеримые результаты | [README и Verified Results](../README.md#verified-results) |
 | Приложения для iPhone, iPad и Mac | [VM One и FlipClock Display](../README.md#app-and-trust-surfaces) |
-| Предварительный обзор Mac 1.4.0 | [Бесплатная синхронизация](../screenshots/flipclock-support-sync.png) 11 настроек через iCloud и [расширенный прогноз Pro](../screenshots/flipclock-prototype.png) с демонстрационными данными |
+| Предварительный обзор Mac 1.4.0 | [Бесплатная синхронизация](../screenshots/flipclock-support-sync.png) настроек через iCloud и [расширенный прогноз Pro](../screenshots/flipclock-prototype.png) с демонстрационными данными |
 | Реальные экраны админки и connected sites | [Admin Operations](../README.md#admin-operations) |
 | Потоки данных, безопасность и архитектурные компромиссы | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Безопасная схема production deployment | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |

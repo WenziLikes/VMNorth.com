@@ -4,79 +4,79 @@
     "selector": "main a[href=\"https://viacheslavmurakhin.com/privacy\"]",
     "width": 390,
     "height": 844,
-    "fingerprint": "6b1d623d72c664ace3a67ceb34e6f026c342231e781d1e14ceed90f7c52371e8",
-    "png": "d25a0d8e40cfcb0a5909baa83e8e8956fc939074d6aa0547acb832e738c6bc1e"
+    "fingerprint": "6836c3398314bf8eb0c0f3d868500c819edfeb62e42769bd618028e07bc8c708",
+    "png": "c88e53d3e1ba1dd6fd8d345f6c2662323cbe3abdc1346fcae7df1bf2a095950b"
   },
   "apps-catalog.png": {
     "route": "/apps",
     "selector": null,
     "width": 1440,
     "height": 960,
-    "fingerprint": "eee40ed348764c11c798bc98afc62fc4eedf15dea650cce9b47615d8244530b7",
-    "png": "31cd1d561f8848fb91d9db56394bd4920831d70f80d7a564c99372dd03444431"
+    "fingerprint": "03301f19e07d0f8382c9bb28def520ecb07f5264fdb455801f555703395fd8be",
+    "png": "68ab4f104c837da310d3f7611bc288a6474bc2d0676723ef1f5874bf261aca8f"
   },
   "flipclock-devices-mobile.png": {
     "route": "/flipclock",
     "selector": "#mobile-preview",
     "width": 390,
     "height": 2000,
-    "fingerprint": "7a19f4f3ad29cb5f7da36989ddc27bf0d5ad3e16424acee8690b57ec8e397f9e",
-    "png": "632927508fdeea1a2afe645c3d33957465b9c9291f3644e3098f0464b05d942e"
+    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
+    "png": "72e8b41958d69b44e7d1d3c155fbd156133341ef594a2084422b720f7c50cdf6"
   },
   "flipclock-devices.png": {
     "route": "/flipclock",
     "selector": "#mobile-preview",
     "width": 1440,
     "height": 2000,
-    "fingerprint": "0b73847e6093b0e448497681da6265c591d6caa93c20b14230e3fc13ca04a5f3",
-    "png": "36f52779baf340296584d1647d2d772abc2d70b48e67a095a53340f6f7a7c17c"
+    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "png": "07e69688c653c0969e907a6148e38ab8cf41242daa732410401d24a73d11b0a9"
   },
   "flipclock-privacy-choices-mobile.png": {
     "route": "/apps/flipclock-display/privacy-choices",
     "selector": "#mobile-data",
     "width": 390,
     "height": 844,
-    "fingerprint": "e063ca0ad07fbbb4dece610af068ff1d42ea800c937aba34f528291bb4c1114d",
-    "png": "1354261f62805e0752bab970256cca7b856c84602a4320aa2ea120c0924054da"
+    "fingerprint": "3f7446aeeaf8fb5099bc348307d93ee94b351834ba7c348f358a6d20fdc03c8e",
+    "png": "82696ae52df052b84e052aeb625d943f8c9825fcead36276c6155cc55552030d"
   },
   "flipclock-privacy-choices.png": {
     "route": "/apps/flipclock-display/privacy-choices",
     "selector": "#mobile-data",
     "width": 1440,
     "height": 960,
-    "fingerprint": "d67766f6b9db920a1bef507d3d2b97537a92361406504949f24b6f9a67f80418",
-    "png": "624c47341998f9f382203b0948bea46c688edfca275234ed5d1936b69752309b"
+    "fingerprint": "49dc6ce1d2a38b1e82b251723145436dd69ff4785e49e75fcc04d928cd70b114",
+    "png": "1f6e53bcea0a9c2817c8bec8f00282bfa1ea6e0c368c95cd45b230196861bb23"
   },
   "flipclock-privacy-mobile.png": {
     "route": "/flipclock/privacy",
     "selector": "#iphone",
     "width": 390,
     "height": 844,
-    "fingerprint": "3aeed8265d56ce92df1351ef74504a11e84320b083365a6d4d3ecfaa6b436285",
-    "png": "dace14c758fb2367b4b1915e286647bc642b60d8a34f804916093512ac1ab2ea"
+    "fingerprint": "f5a496a7da32a8a7fadef115b01ad626fe02d7b05c813c4b2e8d0aa22d5305f5",
+    "png": "0ffd7eb853d7e2119cc12bab25d0cf8fba89c42ca4c1a39fb8e83217a123f309"
   },
   "flipclock-privacy-sync.png": {
     "route": "/flipclock/privacy",
     "selector": "section:has(> h2:text(\"Optional iCloud\"))",
     "width": 1440,
     "height": 960,
-    "fingerprint": "2620ccd988b63e7ae277197e0a398b6259ac4526e23882df3a7130fb381843ea",
-    "png": "71beb0949e36692a052eeb86994d700f477716b40f4607f22810471582400a28"
+    "fingerprint": "68f41a9c5b97dea79cd669b4e3951f7aa6e5f8389bc3328936a87c42cc13abfe",
+    "png": "39459d2e2196fc6b003403d577d44426956518877cadf5b1bd0c41dd5d278591"
   },
   "flipclock-privacy.png": {
     "route": "/flipclock/privacy",
     "selector": null,
     "width": 1440,
     "height": 960,
-    "fingerprint": "2620ccd988b63e7ae277197e0a398b6259ac4526e23882df3a7130fb381843ea",
-    "png": "30f3677def72173471827936f8462b4589820c9ab24dce1031f0720d5d5a90e3"
+    "fingerprint": "68f41a9c5b97dea79cd669b4e3951f7aa6e5f8389bc3328936a87c42cc13abfe",
+    "png": "cb41122493531b5c6cc03b5987991552a0535d2c53a09e1a58cae86d89691de1"
   },
   "flipclock-pro-desktop.png": {
     "route": "/flipclock/support",
     "selector": "#pro-preview",
     "width": 1206,
     "height": 1127,
-    "fingerprint": "59751f83634cad48f1f21b347a7b6f421566f9bd72efeb7473e6f7829f1b1c24",
+    "fingerprint": "ec60da908c735a1eeca9c31ea5fd68081f4209c828ba9136f222c41fc03d8199",
     "png": "668002bfdea061f922e0e4549c06ac71af2fb99ecacd231d377e0078a7a04f5f"
   },
   "flipclock-pro-mobile.png": {
@@ -84,47 +84,47 @@
     "selector": "#pro-preview",
     "width": 304,
     "height": 1324,
-    "fingerprint": "36cd85799c561246662f0bd9f0248ba6fc4ebea130aa963f06b12fc3c5678036",
-    "png": "ebd4eabf96684ab04137e60ae884c686b6f8cb66018c3b4b159e054d4a07cf0f"
+    "fingerprint": "cd818c8b652ef2a0c855356daf68eab4a54735aa47f6e9d904fd16fedc5e3580",
+    "png": "ae6d9d02a5ca95ffa67be0e071a1284834add05c4bc45746e765a7610856bf62"
   },
   "flipclock-product.png": {
     "route": "/flipclock",
     "selector": null,
     "width": 1440,
     "height": 2000,
-    "fingerprint": "0b73847e6093b0e448497681da6265c591d6caa93c20b14230e3fc13ca04a5f3",
-    "png": "033f45b52c9c30eb3ff0660e5d948e661a437faa93e491e19daeeb3db73ed05f"
+    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "png": "0350101f05d0ea261f61e79a642420e40dded928b4ed2236bacafb1839dd73fc"
   },
   "flipclock-prototype.png": {
     "route": "/flipclock",
     "selector": "section[aria-labelledby=\"weather-preview\"]",
     "width": 1440,
     "height": 2000,
-    "fingerprint": "0b73847e6093b0e448497681da6265c591d6caa93c20b14230e3fc13ca04a5f3",
-    "png": "ddc619d1cb030117e68369c2758efc98a3c9be50faccfbe36ca029a1f73c020d"
+    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "png": "bc02fcae91afc443999e19e29f91be2075f87168681f88005da59d90468135b8"
   },
   "flipclock-support-mobile.png": {
     "route": "/flipclock/support",
     "selector": "#iphone",
     "width": 390,
     "height": 844,
-    "fingerprint": "36cd85799c561246662f0bd9f0248ba6fc4ebea130aa963f06b12fc3c5678036",
-    "png": "e0ce8e05fb4effbc0b3e0ddd77e199ed876a615e2a73eea6f69d349eb8e5f17d"
+    "fingerprint": "cd818c8b652ef2a0c855356daf68eab4a54735aa47f6e9d904fd16fedc5e3580",
+    "png": "0ec7be36fa0a6d84e3e111a1e9e91fc960c5fac7159e8b0df82d08491120a079"
   },
   "flipclock-support-sync.png": {
     "route": "/flipclock/support",
     "selector": "article:has(a[href*=\"/sync-en-US\"])",
     "width": 1440,
     "height": 960,
-    "fingerprint": "59751f83634cad48f1f21b347a7b6f421566f9bd72efeb7473e6f7829f1b1c24",
-    "png": "b89d749d5026609b964c5899bdf143004bcd6157a1356c871de63ecc47bcb462"
+    "fingerprint": "ec60da908c735a1eeca9c31ea5fd68081f4209c828ba9136f222c41fc03d8199",
+    "png": "c37a87d741bd21ae59563b469b3f2b294e3aaac5e8e078e37cc62dce3f0e25e9"
   },
   "flipclock-support-version-mobile.png": {
     "route": "/flipclock/support",
     "selector": null,
     "width": 390,
     "height": 844,
-    "fingerprint": "36cd85799c561246662f0bd9f0248ba6fc4ebea130aa963f06b12fc3c5678036",
+    "fingerprint": "cd818c8b652ef2a0c855356daf68eab4a54735aa47f6e9d904fd16fedc5e3580",
     "png": "81662295220316a8b14031dd628a1340c9a9e97fa69e78b944952ec240408c47"
   },
   "flipclock-support.png": {
@@ -132,7 +132,7 @@
     "selector": null,
     "width": 1440,
     "height": 960,
-    "fingerprint": "59751f83634cad48f1f21b347a7b6f421566f9bd72efeb7473e6f7829f1b1c24",
+    "fingerprint": "ec60da908c735a1eeca9c31ea5fd68081f4209c828ba9136f222c41fc03d8199",
     "png": "56f54a8db4399860950d1d9b93805346054a5b69b1fac14b22476406d0c15357"
   },
   "flipclock-terms-mobile.png": {
@@ -140,31 +140,31 @@
     "selector": null,
     "width": 390,
     "height": 844,
-    "fingerprint": "07024c27bfa9fd356476fab676c4cd3013d879f27b0f6bc79d2b5eb5be33e0d8",
-    "png": "dbe473cc5cda25fb5b4899c963e3e35f444592d1ba7588db56371fd9137c86ea"
+    "fingerprint": "cdb2ac6fb797a35ac75ce1050dcdff31935730ea87ed3f563876a189bbb51b4d",
+    "png": "648485a0f7473304227e39c680e50f1fad80d4b308fa60981e183396f3e49ccb"
   },
   "flipclock-terms.png": {
     "route": "/flipclock/terms",
     "selector": null,
     "width": 1440,
     "height": 960,
-    "fingerprint": "cac01d40c6bb72559b9b8323a981b8ea6120e5822b8824306a250ed8e82d1e72",
-    "png": "c83ec0b36f12309428504208629e276e0d2d990aa4679264ab6e5bcfa2fcaed0"
+    "fingerprint": "451303b660f0af025f098d117c0539abd41ec4a4e1b567d54a6a0702fe83735e",
+    "png": "790abe5041595729f2f1e28456886245b916a5ebf9f66c773c4c154416c311f4"
   },
   "flipclock-themes-desktop.png": {
     "route": "/flipclock",
     "selector": "#pro-themes",
     "width": 1180,
     "height": 606,
-    "fingerprint": "0b73847e6093b0e448497681da6265c591d6caa93c20b14230e3fc13ca04a5f3",
-    "png": "cc8bccda14491f67ce1c413b3bf80d38ac9e20b1989c9d8e54ed07932f4842a5"
+    "fingerprint": "d9fcb48ed94a46149c7d75423fc2cc831832b8513874dd7c482d44d538307679",
+    "png": "a8a1adecb48472fcba5d89b3a5e95e46d814644cb234159a62122ac8c7d8d95a"
   },
   "flipclock-themes-mobile.png": {
     "route": "/flipclock",
     "selector": "#pro-themes",
     "width": 366,
     "height": 864,
-    "fingerprint": "7a19f4f3ad29cb5f7da36989ddc27bf0d5ad3e16424acee8690b57ec8e397f9e",
+    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
     "png": "4ab67d8ce8e63ea92d93dba9346c680cc04970f91664183f85a1e7d1726b5a8d"
   },
   "mobile-flipclock.png": {
@@ -172,15 +172,15 @@
     "selector": null,
     "width": 390,
     "height": 2000,
-    "fingerprint": "7a19f4f3ad29cb5f7da36989ddc27bf0d5ad3e16424acee8690b57ec8e397f9e",
-    "png": "075ad13cd2ab97c2d3a834fba15c1cad07ebb8231fdf5c2ee353d7da700c5ec9"
+    "fingerprint": "6a399383a94911b28d182e88bc3360e5896a8d5da9a9267721f7f61ddbb0b0a6",
+    "png": "539dad2ea58ce3fb8afd5f8a1b871beaed41f90811d28021009e6034575ac646"
   },
   "vm-one-alerts-desktop.png": {
     "route": "/vm-one",
     "selector": "#studio-alerts",
     "width": 1180,
     "height": 707,
-    "fingerprint": "f344eac02c2da0a99d4a1a24bc6fc6b706c8d411e18bdace1702572565a882dd",
+    "fingerprint": "513478de4ae085da127f5da9585e52acece2eb8b2ccd7de785dfab8be6d83dd1",
     "png": "b5af399d1eb75a0e80e90a28f6b63eda1b8ab2e704b1f77d2825572f946fa9f0"
   },
   "vm-one-alerts-mobile.png": {
@@ -188,7 +188,7 @@
     "selector": "#studio-alerts",
     "width": 366,
     "height": 734,
-    "fingerprint": "746d9209ef34931a15b3945d238360a3d78d1f0a82ed96e1bb0602b10ec005bc",
-    "png": "fd39cb380fa1874e62f0a2e5cabf016ac4e0a97cb89bf882327f1239b6d1dc60"
+    "fingerprint": "f24448df55bac3112c669d16be13d08d61d8d4c34efed69f3ce25c25108de7ef",
+    "png": "f5e45b28542ccbc020a2f698349009b246edd8f13e2e458192c748f107714c12"
   }
 }

@@ -18,7 +18,11 @@ The public package includes measured verification results, real product screens,
 6. Use [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) to discuss SSE, PostgreSQL and JSON storage, and how the two frontend hosts share the API.
 7. Finish with [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) and state clearly that CI and production monitoring run in the private source repository.
 
-Open the [app catalog](https://vmnorth.com/apps) and compare the two product paths. Show [VM One for iPhone and iPad](https://vmnorth.com/vm-one), then compare the [App Store download](https://apps.apple.com/ca/app/vm-one/id6840408615) and [studio sign-in](https://booking.vmnorth.com/login). Show email and passkey sign-in on the web and on supported devices. Version 0.1.83 fixes navigation from older booking alerts. Explain how an alert opens the assigned visit in My schedule. Then open [FlipClock Display](https://vmnorth.com/flipclock) to compare the clock, schedule and custom background in 1.2.0. In the Mac 1.4.0 preview, switch between rain, sunset and snow with demo data. Open Support to show the free iCloud setup, then Privacy to review the 11 shared settings. The expanded forecast requires Pro. The Mac App Store link opens the released clock. Switch the catalog language and check that each app still leads to its own support and privacy pages.
+Open the [app catalog](https://vmnorth.com/apps) and switch languages. Check that the three products keep their own links.
+
+1. Show the [VM Life pilot](VM-LIFE.md). Follow a sample bill from Today into Calendar. Explain what the newer local build adds and why the page has no store button.
+2. On [VM One](VM-ONE.md), compare the App Store download and studio sign-in. Point out help before sign-in in 0.1.84, then show the earlier simulated appointment alert.
+3. Open [FlipClock](https://vmnorth.com/flipclock). Compare the Mac and mobile downloads. Switch between the lake and dial in the [widget gallery](https://vmnorth.com/flipclock#widgets). The widgets and expanded sync are development examples.
 
 ## Strong Interview Framing
 

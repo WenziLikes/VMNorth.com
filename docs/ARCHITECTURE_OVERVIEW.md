@@ -4,6 +4,10 @@ VMNorth.com serves a multilingual public website and an installable Admin PWA fr
 
 This document intentionally describes boundaries, flows, and trade-offs without exposing private source code, credentials, host addresses, or production configuration.
 
+## Product pages
+
+The [Portfolio catalog](https://github.com/WenziLikes/Portfolio/blob/main/PRODUCTS.md) supplies release fields, shared React components, localized text and selected media. VMNorth provides navigation, four language routes, local support and search metadata. The build compares shared file hashes. Each store release uses its own platform metadata. VM Life stays a private preview without a public install offer.
+
 ## System Context
 
 ```mermaid

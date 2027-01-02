@@ -1,6 +1,6 @@
 # Canadian Hiring Summary
 
-[VM One 0.1.83](https://vmnorth.com/vm-one) now opens the correct visit from older notifications. The app supports passkeys and email codes on supported iPhones and iPads. Specialists can open an assigned visit directly from a booking alert.
+[VM One 0.1.84](VM-ONE.md) adds help before sign-in. FlipClock ships on iPhone and iPad at 1.1.0 and on Mac at 1.2.0. The [VM Life pilot](VM-LIFE.md) separates current access from local work on scanning, family tasks and widgets.
 
 This is a one-page reviewer brief for Canadian recruiters and hiring managers. The canonical product details, evidence, and screenshots live in the repository [README](../README.md).
 
@@ -23,7 +23,7 @@ The work demonstrates end-to-end ownership across product structure, UX, fronten
 | --- | --- |
 | Product scope and measured results | [README and verification snapshot](../README.md#verified-results) |
 | Published apps for iPhone, iPad and Mac | [VM One and FlipClock Display](../README.md#app-and-trust-surfaces) |
-| Mac 1.4.0 preview | [Free iCloud sync](../screenshots/flipclock-support-sync.png) for 11 preferences and an [expanded Pro forecast](../screenshots/flipclock-prototype.png) with demo data |
+| Mac 1.4.0 preview | [Free iCloud sync](../screenshots/flipclock-support-sync.png) for compatible builds and an [expanded Pro forecast](../screenshots/flipclock-prototype.png) with demo data |
 | Admin PWA and connected-site operations | [Admin screenshots](../README.md#admin-operations) |
 | Data flows, security, and trade-offs | [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) |
 | Production topology and release gates | [Deployment Overview](./DEPLOYMENT_OVERVIEW.md) |
